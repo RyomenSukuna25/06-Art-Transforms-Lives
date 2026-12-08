@@ -1,0 +1,257 @@
+{
+  "1440": {
+    "states": [
+      {
+        "visible": true,
+        "photo": "0.596974",
+        "transform": "matrix(1.17912, 0, 0, 1.17912, 0, 0)",
+        "headline": "matrix(1, 0, 0, 1, 0, 98.9898)",
+        "contentBounds": [
+          115.1875,
+          254.78953552246094,
+          654.484375,
+          637.5551605224609
+        ],
+        "width": 1440,
+        "height": 900,
+        "photoLoaded": true,
+        "locked": true
+      },
+      {
+        "visible": true,
+        "photo": "1",
+        "transform": "matrix(1.07907, 0, 0, 1.07907, 0, 0)",
+        "headline": "matrix(1, 0, 0, 1, 0, 8.47126)",
+        "contentBounds": [
+          115.1875,
+          254.78953552246094,
+          654.484375,
+          637.5551605224609
+        ],
+        "width": 1440,
+        "height": 900,
+        "photoLoaded": true,
+        "locked": true
+      },
+      {
+        "visible": true,
+        "photo": "1",
+        "transform": "matrix(1.0306, 0, 0, 1.0306, 0, 0)",
+        "headline": "matrix(1, 0, 0, 1, 0, 0)",
+        "contentBounds": [
+          115.1875,
+          254.78953552246094,
+          654.484375,
+          637.5551605224609
+        ],
+        "width": 1440,
+        "height": 900,
+        "photoLoaded": true,
+        "locked": true
+      },
+      {
+        "hidden": true,
+        "locked": false,
+        "heroOpacity": "1",
+        "overflow": 0
+      },
+      {
+        "replay": true
+      },
+      {
+        "escape": true
+      },
+      {
+        "skip": true
+      }
+    ],
+    "errors": []
+  },
+  "390": {
+    "states": [
+      {
+        "visible": true,
+        "photo": "0.620457",
+        "transform": "matrix(1.17728, 0, 0, 1.17728, 0, 0)",
+        "headline": "matrix(1, 0, 0, 1, 0, 43.0711)",
+        "contentBounds": [
+          27.296875,
+          504.40625,
+          362.703125,
+          717.40625
+        ],
+        "width": 390,
+        "height": 844,
+        "photoLoaded": true,
+        "locked": true
+      },
+      {
+        "visible": true,
+        "photo": "1",
+        "transform": "matrix(1.07824, 0, 0, 1.07824, 0, 0)",
+        "headline": "matrix(1, 0, 0, 1, 0, 3.36984)",
+        "contentBounds": [
+          27.296875,
+          504.40625,
+          362.703125,
+          717.40625
+        ],
+        "width": 390,
+        "height": 844,
+        "photoLoaded": true,
+        "locked": true
+      },
+      {
+        "visible": true,
+        "photo": "1",
+        "transform": "matrix(1.0306, 0, 0, 1.0306, 0, 0)",
+        "headline": "matrix(1, 0, 0, 1, 0, 0)",
+        "contentBounds": [
+          27.296875,
+          504.40625,
+          362.703125,
+          717.40625
+        ],
+        "width": 390,
+        "height": 844,
+        "photoLoaded": true,
+        "locked": true
+      },
+      {
+        "hidden": true,
+        "locked": false,
+        "heroOpacity": "1",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  "984": {
+    "states": [
+      {
+        "visible": true,
+        "photo": "0.597029",
+        "transform": "matrix(1.17911, 0, 0, 1.17911, 0, 0)",
+        "headline": "matrix(1, 0, 0, 1, 0, 67.6523)",
+        "contentBounds": [
+          78.71875,
+          84.11968994140625,
+          447.234375,
+          379.96343994140625
+        ],
+        "width": 984,
+        "height": 470,
+        "photoLoaded": true,
+        "locked": true
+      },
+      {
+        "visible": true,
+        "photo": "1",
+        "transform": "matrix(1.07824, 0, 0, 1.07824, 0, 0)",
+        "headline": "matrix(1, 0, 0, 1, 0, 5.29323)",
+        "contentBounds": [
+          78.71875,
+          84.11968994140625,
+          447.234375,
+          379.96343994140625
+        ],
+        "width": 984,
+        "height": 470,
+        "photoLoaded": true,
+        "locked": true
+      },
+      {
+        "visible": true,
+        "photo": "1",
+        "transform": "matrix(1.0306, 0, 0, 1.0306, 0, 0)",
+        "headline": "matrix(1, 0, 0, 1, 0, 0)",
+        "contentBounds": [
+          78.71875,
+          84.11968994140625,
+          447.234375,
+          379.96343994140625
+        ],
+        "width": 984,
+        "height": 470,
+        "photoLoaded": true,
+        "locked": true
+      },
+      {
+        "hidden": true,
+        "locked": false,
+        "heroOpacity": "1",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  "320": {
+    "states": [
+      {
+        "visible": true,
+        "photo": "0.682429",
+        "transform": "matrix(1.17181, 0, 0, 1.17181, 0, 0)",
+        "headline": "matrix(1, 0, 0, 1, 0, 38.3094)",
+        "contentBounds": [
+          22.390625,
+          272.375,
+          297.609375,
+          476
+        ],
+        "width": 320,
+        "height": 568,
+        "photoLoaded": true,
+        "locked": true
+      },
+      {
+        "visible": true,
+        "photo": "1",
+        "transform": "matrix(1.07502, 0, 0, 1.07502, 0, 0)",
+        "headline": "matrix(1, 0, 0, 1, 0, 2.0685)",
+        "contentBounds": [
+          22.390625,
+          272.375,
+          297.609375,
+          476
+        ],
+        "width": 320,
+        "height": 568,
+        "photoLoaded": true,
+        "locked": true
+      },
+      {
+        "visible": true,
+        "photo": "1",
+        "transform": "matrix(1.02988, 0, 0, 1.02988, 0, 0)",
+        "headline": "matrix(1, 0, 0, 1, 0, 0)",
+        "contentBounds": [
+          22.390625,
+          272.375,
+          297.609375,
+          476
+        ],
+        "width": 320,
+        "height": 568,
+        "photoLoaded": true,
+        "locked": true
+      },
+      {
+        "hidden": true,
+        "locked": false,
+        "heroOpacity": "1",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  "reduced": {
+    "hidden": true,
+    "locked": false,
+    "hero": "1"
+  },
+  "no-js": {
+    "hidden": true,
+    "sections": 13
+  },
+  "repeat_load": true
+}

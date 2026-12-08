@@ -1,0 +1,611 @@
+[
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "overflow": 0,
+    "errors": [],
+    "journey": {
+      "pinned": true,
+      "start": 1223.6875,
+      "travel": 1485,
+      "top": 73,
+      "sceneHeight": 827,
+      "scrollHeight": 827,
+      "position": "sticky",
+      "samples": [
+        {
+          "stage": "0",
+          "top": 73,
+          "bottom": 900,
+          "progress": "0.07967171717171717",
+          "y": 1342
+        },
+        {
+          "stage": "1",
+          "top": 73,
+          "bottom": 900,
+          "progress": "0.4796717171717172",
+          "y": 1936
+        },
+        {
+          "stage": "2",
+          "top": 73,
+          "bottom": 900,
+          "progress": "0.8601430976430976",
+          "y": 2501
+        },
+        {
+          "stage": "2",
+          "top": -45,
+          "bottom": 782,
+          "progress": "1",
+          "y": 2827
+        }
+      ]
+    },
+    "gallery": {
+      "pinned": true,
+      "start": 3535.6875,
+      "travel": 1485,
+      "top": 73,
+      "sceneHeight": 827,
+      "scrollHeight": 827,
+      "position": "sticky",
+      "samples": [
+        {
+          "stage": "01 / 03",
+          "top": 73,
+          "bottom": 900,
+          "progress": "0.07967171717171717",
+          "y": 3654
+        },
+        {
+          "stage": "02 / 03",
+          "top": 73,
+          "bottom": 900,
+          "progress": "0.4796717171717172",
+          "y": 4248
+        },
+        {
+          "stage": "03 / 03",
+          "top": 73,
+          "bottom": 900,
+          "progress": "0.8601430976430976",
+          "y": 4813
+        },
+        {
+          "stage": "03 / 03",
+          "top": -45,
+          "bottom": 782,
+          "progress": "1",
+          "y": 5139
+        }
+      ]
+    },
+    "brokenImages": 0
+  },
+  {
+    "viewport": [
+      984,
+      470
+    ],
+    "overflow": 0,
+    "errors": [],
+    "journey": {
+      "pinned": true,
+      "start": 1381.625,
+      "travel": 776,
+      "top": 71,
+      "sceneHeight": 399,
+      "scrollHeight": 399,
+      "position": "sticky",
+      "samples": [
+        {
+          "stage": "0",
+          "top": 71,
+          "bottom": 470,
+          "progress": "0.08038015463917526",
+          "y": 1444
+        },
+        {
+          "stage": "1",
+          "top": 71,
+          "bottom": 470,
+          "progress": "0.4798646907216495",
+          "y": 1754
+        },
+        {
+          "stage": "2",
+          "top": 71,
+          "bottom": 470,
+          "progress": "0.8600193298969072",
+          "y": 2049
+        },
+        {
+          "stage": "2",
+          "top": 9,
+          "bottom": 408,
+          "progress": "1",
+          "y": 2220
+        }
+      ]
+    },
+    "gallery": {
+      "pinned": true,
+      "start": 2556.625,
+      "travel": 776,
+      "top": 71,
+      "sceneHeight": 399,
+      "scrollHeight": 399,
+      "position": "sticky",
+      "samples": [
+        {
+          "stage": "01 / 03",
+          "top": 71,
+          "bottom": 470,
+          "progress": "0.08038015463917526",
+          "y": 2619
+        },
+        {
+          "stage": "02 / 03",
+          "top": 71,
+          "bottom": 470,
+          "progress": "0.4798646907216495",
+          "y": 2929
+        },
+        {
+          "stage": "03 / 03",
+          "top": 71,
+          "bottom": 470,
+          "progress": "0.8600193298969072",
+          "y": 3224
+        },
+        {
+          "stage": "03 / 03",
+          "top": 9,
+          "bottom": 408,
+          "progress": "1",
+          "y": 3395
+        }
+      ]
+    },
+    "brokenImages": 0
+  },
+  {
+    "viewport": [
+      1024,
+      600
+    ],
+    "overflow": 0,
+    "errors": [],
+    "journey": {
+      "pinned": true,
+      "start": 1384.3125,
+      "travel": 990,
+      "top": 71,
+      "sceneHeight": 529,
+      "scrollHeight": 529,
+      "position": "sticky",
+      "samples": [
+        {
+          "stage": "0",
+          "top": 71,
+          "bottom": 600,
+          "progress": "0.08049242424242424",
+          "y": 1464
+        },
+        {
+          "stage": "1",
+          "top": 71,
+          "bottom": 600,
+          "progress": "0.4804924242424242",
+          "y": 1860
+        },
+        {
+          "stage": "2",
+          "top": 71,
+          "bottom": 600,
+          "progress": "0.860290404040404",
+          "y": 2236
+        },
+        {
+          "stage": "2",
+          "top": -9,
+          "bottom": 520,
+          "progress": "1",
+          "y": 2454
+        }
+      ]
+    },
+    "gallery": {
+      "pinned": true,
+      "start": 2903.3125,
+      "travel": 990,
+      "top": 71,
+      "sceneHeight": 529,
+      "scrollHeight": 529,
+      "position": "sticky",
+      "samples": [
+        {
+          "stage": "01 / 03",
+          "top": 71,
+          "bottom": 600,
+          "progress": "0.08049242424242424",
+          "y": 2983
+        },
+        {
+          "stage": "02 / 03",
+          "top": 71,
+          "bottom": 600,
+          "progress": "0.4804924242424242",
+          "y": 3379
+        },
+        {
+          "stage": "03 / 03",
+          "top": 71,
+          "bottom": 600,
+          "progress": "0.860290404040404",
+          "y": 3755
+        },
+        {
+          "stage": "03 / 03",
+          "top": -9,
+          "bottom": 520,
+          "progress": "1",
+          "y": 3973
+        }
+      ]
+    },
+    "brokenImages": 0
+  },
+  {
+    "viewport": [
+      768,
+      900
+    ],
+    "overflow": 0,
+    "errors": [],
+    "journey": {
+      "pinned": true,
+      "start": 1542.296875,
+      "travel": 1485,
+      "top": 68,
+      "sceneHeight": 832,
+      "scrollHeight": 832,
+      "position": "sticky",
+      "samples": [
+        {
+          "stage": "0",
+          "top": 68,
+          "bottom": 900,
+          "progress": "0.0799347643097643",
+          "y": 1661
+        },
+        {
+          "stage": "1",
+          "top": 68,
+          "bottom": 900,
+          "progress": "0.4799347643097643",
+          "y": 2255
+        },
+        {
+          "stage": "2",
+          "top": 68,
+          "bottom": 900,
+          "progress": "0.8597327441077441",
+          "y": 2819
+        },
+        {
+          "stage": "2",
+          "top": -51,
+          "bottom": 781,
+          "progress": "1",
+          "y": 3146
+        }
+      ]
+    },
+    "gallery": {
+      "pinned": true,
+      "start": 3859.296875,
+      "travel": 1485,
+      "top": 68,
+      "sceneHeight": 832,
+      "scrollHeight": 832,
+      "position": "sticky",
+      "samples": [
+        {
+          "stage": "01 / 03",
+          "top": 68,
+          "bottom": 900,
+          "progress": "0.0799347643097643",
+          "y": 3978
+        },
+        {
+          "stage": "02 / 03",
+          "top": 68,
+          "bottom": 900,
+          "progress": "0.4799347643097643",
+          "y": 4572
+        },
+        {
+          "stage": "03 / 03",
+          "top": 68,
+          "bottom": 900,
+          "progress": "0.8597327441077441",
+          "y": 5136
+        },
+        {
+          "stage": "03 / 03",
+          "top": -51,
+          "bottom": 781,
+          "progress": "1",
+          "y": 5463
+        }
+      ]
+    },
+    "brokenImages": 0
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "overflow": 0,
+    "errors": [],
+    "journey": {
+      "pinned": true,
+      "start": 1451.1875,
+      "travel": 1393,
+      "top": 63,
+      "sceneHeight": 781,
+      "scrollHeight": 781,
+      "position": "sticky",
+      "samples": [
+        {
+          "stage": "0",
+          "top": 63,
+          "bottom": 844,
+          "progress": "0.08026740847092606",
+          "y": 1563
+        },
+        {
+          "stage": "1",
+          "top": 63,
+          "bottom": 844,
+          "progress": "0.48012383345297915",
+          "y": 2120
+        },
+        {
+          "stage": "2",
+          "top": 63,
+          "bottom": 844,
+          "progress": "0.8598797559224695",
+          "y": 2649
+        },
+        {
+          "stage": "2",
+          "top": -49,
+          "bottom": 732,
+          "progress": "1",
+          "y": 2956
+        }
+      ]
+    },
+    "gallery": {
+      "pinned": true,
+      "start": 3625.1875,
+      "travel": 1393,
+      "top": 63,
+      "sceneHeight": 781,
+      "scrollHeight": 781,
+      "position": "sticky",
+      "samples": [
+        {
+          "stage": "01 / 03",
+          "top": 63,
+          "bottom": 844,
+          "progress": "0.08026740847092606",
+          "y": 3737
+        },
+        {
+          "stage": "02 / 03",
+          "top": 63,
+          "bottom": 844,
+          "progress": "0.48012383345297915",
+          "y": 4294
+        },
+        {
+          "stage": "03 / 03",
+          "top": 63,
+          "bottom": 844,
+          "progress": "0.8598797559224695",
+          "y": 4823
+        },
+        {
+          "stage": "03 / 03",
+          "top": -49,
+          "bottom": 732,
+          "progress": "1",
+          "y": 5130
+        }
+      ]
+    },
+    "brokenImages": 0
+  },
+  {
+    "viewport": [
+      320,
+      568
+    ],
+    "overflow": 0,
+    "errors": [],
+    "journey": {
+      "pinned": true,
+      "start": 1417.28125,
+      "travel": 937,
+      "top": 60,
+      "sceneHeight": 508,
+      "scrollHeight": 508,
+      "position": "sticky",
+      "samples": [
+        {
+          "stage": "0",
+          "top": 60,
+          "bottom": 568,
+          "progress": "0.07974252934898612",
+          "y": 1492
+        },
+        {
+          "stage": "1",
+          "top": 60,
+          "bottom": 568,
+          "progress": "0.4799559765208111",
+          "y": 1867
+        },
+        {
+          "stage": "2",
+          "top": 60,
+          "bottom": 568,
+          "progress": "0.8598919423692636",
+          "y": 2223
+        },
+        {
+          "stage": "2",
+          "top": -15,
+          "bottom": 493,
+          "progress": "1",
+          "y": 2429
+        }
+      ]
+    },
+    "gallery": {
+      "pinned": true,
+      "start": 2862.28125,
+      "travel": 937,
+      "top": 60,
+      "sceneHeight": 508,
+      "scrollHeight": 508,
+      "position": "sticky",
+      "samples": [
+        {
+          "stage": "01 / 03",
+          "top": 60,
+          "bottom": 568,
+          "progress": "0.07974252934898612",
+          "y": 2937
+        },
+        {
+          "stage": "02 / 03",
+          "top": 60,
+          "bottom": 568,
+          "progress": "0.4799559765208111",
+          "y": 3312
+        },
+        {
+          "stage": "03 / 03",
+          "top": 60,
+          "bottom": 568,
+          "progress": "0.8598919423692636",
+          "y": 3668
+        },
+        {
+          "stage": "03 / 03",
+          "top": -15,
+          "bottom": 493,
+          "progress": "1",
+          "y": 3874
+        }
+      ]
+    },
+    "brokenImages": 0
+  },
+  {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "overflow": 0,
+    "errors": [],
+    "journey": {
+      "pinned": true,
+      "start": 1406.984375,
+      "travel": 1580,
+      "top": 73,
+      "sceneHeight": 1007,
+      "scrollHeight": 1007,
+      "position": "sticky",
+      "samples": [
+        {
+          "stage": "0",
+          "top": 73,
+          "bottom": 1080,
+          "progress": "0.0797567246835443",
+          "y": 1533
+        },
+        {
+          "stage": "1",
+          "top": 73,
+          "bottom": 1080,
+          "progress": "0.4797567246835443",
+          "y": 2165
+        },
+        {
+          "stage": "2",
+          "top": 73,
+          "bottom": 1080,
+          "progress": "0.8601364715189873",
+          "y": 2766
+        },
+        {
+          "stage": "2",
+          "top": -53,
+          "bottom": 954,
+          "progress": "1",
+          "y": 3113
+        }
+      ]
+    },
+    "gallery": {
+      "pinned": true,
+      "start": 3993.984375,
+      "travel": 1580,
+      "top": 73,
+      "sceneHeight": 1007,
+      "scrollHeight": 1007,
+      "position": "sticky",
+      "samples": [
+        {
+          "stage": "01 / 03",
+          "top": 73,
+          "bottom": 1080,
+          "progress": "0.0797567246835443",
+          "y": 4120
+        },
+        {
+          "stage": "02 / 03",
+          "top": 73,
+          "bottom": 1080,
+          "progress": "0.4797567246835443",
+          "y": 4752
+        },
+        {
+          "stage": "03 / 03",
+          "top": 73,
+          "bottom": 1080,
+          "progress": "0.8601364715189873",
+          "y": 5353
+        },
+        {
+          "stage": "03 / 03",
+          "top": -53,
+          "bottom": 954,
+          "progress": "1",
+          "y": 5700
+        }
+      ]
+    },
+    "brokenImages": 0
+  }
+]

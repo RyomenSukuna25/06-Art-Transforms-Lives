@@ -1,20 +1,16 @@
-# Concept 06 — QA report
+# Signature Edition — QA, 8 December 2026
 
-## Actual browser checks
-Chromium was launched through Playwright. Direct `file://` and localhost navigation returned `ERR_BLOCKED_BY_ADMINISTRATOR` in this sandbox. The tests therefore rendered the complete HTML with its exact CSS and JavaScript and embedded local image bytes using data URLs (dynamic asset resolution was adapted for the test harness only). This verified visual layout and behavior but not browser navigation to an extracted ZIP on the user's computer. Static paths were separately checked and all exist.
+Test environment: headless Chromium using Playwright. The exact self-contained offline HTML was loaded with `page.set_content`; browser policy blocked direct `file://` navigation. Physical phones and other browser engines were not tested. No claim of direct file navigation testing is made.
 
-### Layout and visibility
-- Initial normal-motion run: 1920, 1440, 1280, 1024, 768, 390, and 320 px: zero horizontal overflow, zero missing images, zero reported JavaScript page errors. The tool timed out before the last two widths.
-- Final reduced-motion run: 430, 360, 1440, 768, and 390 px: zero horizontal overflow, zero missing images, zero reported JavaScript page errors; 11 homepage sections present.
-- The desktop, tablet and mobile full-page captures were visually inspected before final contrast and gallery-spacing adjustments. Final screenshots are bundled in `QA/`.
-- No-JavaScript and reduced-motion tests on 390 px: intro hidden, h1 and footer visible. Reduced-motion test uses simulated media preference.
+## Verified
+- At 984×470, 1440×900, 390×844 and 320×568, both scenes held a constant measured top coordinate through all three states, released after 100% scroll progress and reversed correctly. Manual chapter and gallery arrow controls synced native scroll position; artwork dialog opened and Escape dismissed it.
+- Final checks at 360×640, 430×932, 768×900, 1024×600, 1280×720 and 1920×1080 found both pinned scenes available and no horizontal overflow, broken loaded images or JavaScript page errors. Earlier pin sampling also verified 768×900, 1024×600 and 1920×1080.
+- The reflection canvas contained 21,200 nontransparent pixels at the sampled desktop archive state; the original lotus reflection canvas changed between two frames.
+- New philosophy path reached all three touchpoints; portrait/copy remained unobstructed. Mobile menu opened. Motion pause and reduced-motion disabled pinning; no-JS preview retained 13 main sections and hid the intro.
+- Screenshots of final journey, archive, philosophy, invitation and lotus are in QA/. These are viewport captures, not artificial mockups. The earlier `signature-pin-tests.json` records pin geometry before the final optical effects; final interaction and visual tests reflect final HTML.
 
-### Actual motion and interaction tests
-At 1440 px, CSS camera transform changed between sampled times, scroll depth property changed after scrolling, and captured canvas bytes differed between timed samples for Earth, ribbons and water. The intro was captured while playing. At 1440, 768 and 390 px, carousel advanced, gallery opened, artwork expanded, keyboard arrow navigation selected the next artwork, Escape closed the dialog, and the timeline changed. Mobile menu opened and closed at 768 and 390 px. No full real-device FPS benchmark or screen-reader audit performed.
+## Intentional fallbacks
+For very short viewports that cannot contain the scene (less than 300px available or content exceeds the compact layout), normal scrolling is retained. No wheel/touch event is trapped. The path and ornament are conceptual design elements. Original portrait/archive, content verification and donation functionality remain subject to foundation approval; see SOURCES.md and ASSETS.md.
 
-### Known limitations
-- The original standalone founder photograph and separate 4K logo were not accessible as raw files. An unchanged supplied seal and its isolated portrait are included. The generated hero is 1536 × 1024, below the preferred 1920 px width, and is a likeness-based artistic interpretation rather than a verified original photograph.
-- Supporting illustrations are original scalable vectors rather than photographic art/community scenes; the concept is therefore visually adapted from, not pixel-identical to, the reference.
-- The site is a homepage concept; payment, videos, confirmed events, social profiles, translated pages, and CMS are not operational.
-- Globe uses a CPU Canvas projection and simulated lights, not a physically realistic WebGL Earth. Water uses animated SVG flower and canvas reflection light/ripples.
-- No native Framer assets or code were copied. Framer-inspired motion techniques are custom code.
+## Opening Film revision
+The recorded `QA/opening-film-tests.json` verifies the intro at 1440×900, 390×844, 984×470 and 320×568, including changing image opacity and transform, unlocked scrolling after handoff, no page errors, replay, Escape, skip, repeated loading, reduced-motion and no-JavaScript fallback. These are recorded tests from the opening revision; no new browser run was made during packaging.

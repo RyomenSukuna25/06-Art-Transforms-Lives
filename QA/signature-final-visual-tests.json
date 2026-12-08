@@ -1,0 +1,121 @@
+{
+  "360x640": {
+    "scenes": [
+      {
+        "id": "journey",
+        "pinned": true,
+        "available": 577,
+        "scrollHeight": 577
+      },
+      {
+        "id": "gallery",
+        "pinned": true,
+        "available": 577,
+        "scrollHeight": 577
+      }
+    ],
+    "overflow": 0,
+    "broken": 0,
+    "errors": []
+  },
+  "430x932": {
+    "scenes": [
+      {
+        "id": "journey",
+        "pinned": true,
+        "available": 869,
+        "scrollHeight": 869
+      },
+      {
+        "id": "gallery",
+        "pinned": true,
+        "available": 869,
+        "scrollHeight": 869
+      }
+    ],
+    "overflow": 0,
+    "broken": 0,
+    "errors": []
+  },
+  "1280x720": {
+    "scenes": [
+      {
+        "id": "journey",
+        "pinned": true,
+        "available": 647,
+        "scrollHeight": 647
+      },
+      {
+        "id": "gallery",
+        "pinned": true,
+        "available": 647,
+        "scrollHeight": 647
+      }
+    ],
+    "overflow": 0,
+    "broken": 0,
+    "errors": []
+  },
+  "768x900": {
+    "scenes": [
+      {
+        "id": "journey",
+        "pinned": true,
+        "available": 832,
+        "scrollHeight": 832
+      },
+      {
+        "id": "gallery",
+        "pinned": true,
+        "available": 832,
+        "scrollHeight": 832
+      }
+    ],
+    "overflow": 0,
+    "broken": 0,
+    "errors": []
+  },
+  "1024x600": {
+    "scenes": [
+      {
+        "id": "journey",
+        "pinned": true,
+        "available": 529,
+        "scrollHeight": 529
+      },
+      {
+        "id": "gallery",
+        "pinned": true,
+        "available": 529,
+        "scrollHeight": 529
+      }
+    ],
+    "overflow": 0,
+    "broken": 0,
+    "errors": []
+  },
+  "1920x1080": {
+    "scenes": [
+      {
+        "id": "journey",
+        "pinned": true,
+        "available": 1007,
+        "scrollHeight": 1007
+      },
+      {
+        "id": "gallery",
+        "pinned": true,
+        "available": 1007,
+        "scrollHeight": 1007
+      }
+    ],
+    "overflow": 0,
+    "broken": 0,
+    "errors": []
+  },
+  "archive_reflection": {
+    "nontransparentPixels": 21200
+  },
+  "lotus_water_changed": true,
+  "errors": []
+}

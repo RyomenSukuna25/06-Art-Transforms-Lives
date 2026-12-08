@@ -1,0 +1,397 @@
+{
+  "source_navigation": {
+    "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/premium-work/06-Art-Transforms-Lives/index.html\nCall log:\n  - navigating to \"file:///mnt/data/premium-work/06-Art-Transforms-Lives/index.html\", waiting until \"load\"\n"
+  },
+  "984x470": {
+    "journey": [
+      [
+        71,
+        0,
+        true,
+        0
+      ],
+      [
+        71,
+        1,
+        true,
+        0
+      ],
+      [
+        71,
+        2,
+        true,
+        0
+      ],
+      [
+        33,
+        2,
+        true,
+        0
+      ],
+      [
+        71,
+        1,
+        true,
+        0
+      ],
+      [
+        71,
+        0,
+        true,
+        0
+      ]
+    ],
+    "manualChapter": [
+      "2",
+      0.8329574742268041
+    ],
+    "gallery": [
+      [
+        71,
+        "01 / 03",
+        true,
+        0
+      ],
+      [
+        71,
+        "02 / 03",
+        true,
+        0
+      ],
+      [
+        71,
+        "03 / 03",
+        true,
+        0
+      ],
+      [
+        33,
+        "03 / 03",
+        true,
+        0
+      ],
+      [
+        71,
+        "02 / 03",
+        true,
+        0
+      ],
+      [
+        71,
+        "01 / 03",
+        true,
+        0
+      ]
+    ],
+    "manualGallery": [
+      "02 / 03",
+      0.5004832474226805
+    ],
+    "galleryDialog": true,
+    "thread": [
+      "1",
+      3
+    ],
+    "pausedPins": 0,
+    "overflow": 0,
+    "errors": [],
+    "brokenImages": 0
+  },
+  "1440x900": {
+    "journey": [
+      [
+        73,
+        0,
+        true,
+        0
+      ],
+      [
+        73,
+        1,
+        true,
+        0
+      ],
+      [
+        73,
+        2,
+        true,
+        0
+      ],
+      [
+        -1,
+        2,
+        true,
+        0
+      ],
+      [
+        73,
+        1,
+        true,
+        0
+      ],
+      [
+        73,
+        0,
+        true,
+        0
+      ]
+    ],
+    "manualChapter": [
+      "2",
+      0.8332070707070707
+    ],
+    "gallery": [
+      [
+        73,
+        "01 / 03",
+        true,
+        0
+      ],
+      [
+        73,
+        "02 / 03",
+        true,
+        0
+      ],
+      [
+        73,
+        "03 / 03",
+        true,
+        0
+      ],
+      [
+        -1,
+        "03 / 03",
+        true,
+        0
+      ],
+      [
+        73,
+        "02 / 03",
+        true,
+        0
+      ],
+      [
+        73,
+        "01 / 03",
+        true,
+        0
+      ]
+    ],
+    "manualGallery": [
+      "02 / 03",
+      0.49987373737373736
+    ],
+    "galleryDialog": true,
+    "thread": [
+      "1",
+      3
+    ],
+    "pausedPins": 0,
+    "overflow": 0,
+    "errors": [],
+    "brokenImages": 0
+  },
+  "390x844": {
+    "journey": [
+      [
+        63,
+        0,
+        true,
+        0
+      ],
+      [
+        63,
+        1,
+        true,
+        0
+      ],
+      [
+        63,
+        2,
+        true,
+        0
+      ],
+      [
+        -7,
+        2,
+        true,
+        0
+      ],
+      [
+        63,
+        1,
+        true,
+        0
+      ],
+      [
+        63,
+        0,
+        true,
+        0
+      ]
+    ],
+    "manualChapter": [
+      "2",
+      0.8333183776022972
+    ],
+    "gallery": [
+      [
+        63,
+        "01 / 03",
+        true,
+        0
+      ],
+      [
+        63,
+        "02 / 03",
+        true,
+        0
+      ],
+      [
+        63,
+        "03 / 03",
+        true,
+        0
+      ],
+      [
+        -7,
+        "03 / 03",
+        true,
+        0
+      ],
+      [
+        63,
+        "02 / 03",
+        true,
+        0
+      ],
+      [
+        63,
+        "01 / 03",
+        true,
+        0
+      ]
+    ],
+    "manualGallery": [
+      "02 / 03",
+      0.5002243359655419
+    ],
+    "galleryDialog": true,
+    "thread": [
+      "1",
+      3
+    ],
+    "menuOpen": "true",
+    "pausedPins": 0,
+    "overflow": 0,
+    "errors": [],
+    "brokenImages": 0
+  },
+  "320x568": {
+    "journey": [
+      [
+        60,
+        0,
+        true,
+        0
+      ],
+      [
+        60,
+        1,
+        true,
+        0
+      ],
+      [
+        60,
+        2,
+        true,
+        0
+      ],
+      [
+        13,
+        2,
+        true,
+        0
+      ],
+      [
+        60,
+        1,
+        true,
+        0
+      ],
+      [
+        60,
+        0,
+        true,
+        0
+      ]
+    ],
+    "manualChapter": [
+      "2",
+      0.8332110458911419
+    ],
+    "gallery": [
+      [
+        60,
+        "01 / 03",
+        true,
+        0
+      ],
+      [
+        60,
+        "02 / 03",
+        true,
+        0
+      ],
+      [
+        60,
+        "03 / 03",
+        true,
+        0
+      ],
+      [
+        13,
+        "03 / 03",
+        true,
+        0
+      ],
+      [
+        60,
+        "02 / 03",
+        true,
+        0
+      ],
+      [
+        60,
+        "01 / 03",
+        true,
+        0
+      ]
+    ],
+    "manualGallery": [
+      "02 / 03",
+      0.5002334578441836
+    ],
+    "galleryDialog": true,
+    "thread": [
+      "1",
+      3
+    ],
+    "menuOpen": "true",
+    "pausedPins": 0,
+    "overflow": 0,
+    "errors": [],
+    "brokenImages": 0
+  },
+  "reduced_motion": {
+    "pinned": 0,
+    "introHidden": true,
+    "overflow": 0
+  },
+  "no_js": {
+    "sections": 13,
+    "introDisplay": "none",
+    "overflow": 0
+  }
+}
