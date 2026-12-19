@@ -349,3 +349,19 @@ html:not(.js) .earth-stage .globe{background:url(assets/earth-map.webp) center/a
 @media(max-width:580px){.vision-thread{height:65px;margin-top:20px}.vision-values{gap:8px}.vision-values strong{font-size:clamp(14px,4.2vw,20px)}.vision-values small{font-size:11px}.vision-values>div{padding-inline:1px}}
 .motion-paused .philo-art img{transform:none!important}.motion-paused .intervention-light{transform:none}
 @media(prefers-reduced-motion:reduce){.philo-art img,.intervention-light{transform:none!important}}
+
+/* 8-item responsive navigation extension (preserves existing style & mobile drawer). */
+.nav{padding-inline:clamp(16px,3.2%,48px);gap:clamp(12px,1.4vw,22px)}
+.nav nav{gap:clamp(10px,1.15vw,20px);font-size:clamp(11.5px,.88vw,13px);min-width:0}
+.nav nav a{white-space:nowrap}
+.nav .brand,.navright{flex-shrink:0}
+@media(max-width:1180px){
+  .nav{padding:10px 5%;gap:10px}
+  .nav nav{display:none;position:absolute;top:100%;left:0;right:0;background:#091e2ff5;backdrop-filter:blur(16px);border-bottom:1px solid #eab97738;flex-direction:column;align-items:stretch;padding:14px 5% 22px;gap:0;max-height:calc(100svh - 70px);overflow-y:auto;font-size:14px}
+  .nav nav.open{display:flex}
+  .nav nav a{padding:12px 8px;border-bottom:1px solid #f1c58b20;white-space:normal}
+  .nav nav a:last-child{border-bottom:0}
+  .nav nav a:after{display:none}
+  .nav nav a.active{color:var(--gold);padding-left:14px;border-left:2px solid var(--gold)}
+  .menu{display:block}
+}
