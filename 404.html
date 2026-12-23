@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="#071b2c" name="theme-color"/>
+  <meta content="noindex, follow" name="robots"/>
+  <title>Page Not Found | Otari Aai Charitable Foundation</title>
+  <script>
+    (() => {
+      const legacy = {
+        'otari-aai.html': 'otari-aai/',
+        'art-archive.html': 'art-and-archive/',
+        'art-and-archive.html': 'art-and-archive/',
+        'foundation.html': 'the-foundation/',
+        'the-foundation.html': 'the-foundation/',
+        'initiatives.html': 'initiatives-and-education/',
+        'initiatives-and-education.html': 'initiatives-and-education/',
+        'media.html': 'media-and-resources/',
+        'media-and-resources.html': 'media-and-resources/',
+        'get-involved.html': 'get-involved/',
+        'contact.html': 'contact/',
+        'index.html': ''
+      };
+      const path = location.pathname;
+      const isProject = path.startsWith('/06-Art-Transforms-Lives/');
+      const siteRoot = isProject ? '/06-Art-Transforms-Lives/' : '/';
+      const rel = path.slice(siteRoot.length).replace(/\/+$/, '');
+      const key = rel.toLowerCase();
+      if (Object.prototype.hasOwnProperty.call(legacy, key)) {
+        location.replace(siteRoot + legacy[key] + location.search + location.hash);
+        return;
+      }
+      window.__otariSiteRoot = siteRoot;
+    })();
+  </script>
+  <style>
+    :root { --bg: #071824; --gold: #f4c17d; --cream: #fcf4e6; --serif: Georgia, 'Times New Roman', serif; --sans: Arial, Helvetica, sans-serif; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; background: radial-gradient(ellipse 68% 58% at 50% 42%, rgba(212,150,92,.18), rgba(16,43,64,.6) 52%, #061723 100%); color: var(--cream); font: 16px/1.6 var(--sans); }
+    body { display: grid; place-items: center; padding: 32px 20px; }
+    .card { width: min(600px, 100%); text-align: center; padding: clamp(32px, 5vw, 54px) clamp(22px, 4vw, 44px); border-radius: 26px; background: linear-gradient(155deg, rgba(16,43,64,.76), rgba(7,24,36,.88)); border: 1px solid rgba(244,193,125,.28); box-shadow: 0 24px 70px rgba(3,12,20,.58); }
+    .eyebrow { font-size: 10px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: #eac28e; margin: 0 0 12px; }
+    h1 { font: 400 clamp(34px, 6vw, 56px)/1.05 var(--serif); margin: 0 0 14px; color: #fff2dc; letter-spacing: -.03em; }
+    p { color: #d8e0e6; margin: 0 auto 26px; max-width: 440px; }
+    a.gold { display: inline-flex; align-items: center; justify-content: center; gap: 10px; border: 1px solid #e9b56b; border-radius: 100px; padding: 12px 26px; font-size: 13px; font-weight: 600; background: linear-gradient(115deg, #ffda9f, #e9a64e); color: #20150d; text-decoration: none; }
+    a.gold:hover { transform: translateY(-2px); box-shadow: 0 8px 24px #f8b75c40; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <p class="eyebrow">404 · Otari Aai Charitable Foundation</p>
+    <h1>Page Not Found</h1>
+    <p>The page you are looking for may have moved to a new address. Please return to the homepage to explore the foundation.</p>
+    <a class="gold" id="home-link" href="/">← Return to Home</a>
+  </main>
+  <script>
+    if (window.__otariSiteRoot) {
+      document.getElementById('home-link').setAttribute('href', window.__otariSiteRoot);
+    }
+  </script>
+</body>
+</html>
