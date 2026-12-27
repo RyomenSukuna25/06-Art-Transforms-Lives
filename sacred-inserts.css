@@ -88,3 +88,16 @@
 @media(max-width:360px){.sc-insert{padding-inline:15px}.sc-insert .canvas-editorial h2{font-size:42px}.sc-insert .canvas-frame-top,.sc-insert .canvas-frame-bottom{font-size:7px}.sc-insert .canvas-buttons button:not(.canvas-play){padding:8px 5px}}
 @media(prefers-reduced-motion:reduce){.sc-art-card img,.sc-art-card>div,.sc-insert button{transition:none!important}.sc-art-card img,.sc-art-card>div{transform:none!important}}
 html.motion-paused .sc-art-card img,html.motion-paused .sc-art-card>div{transition:none!important}
+
+/* Isolated touch and compact-width safeguards; no existing homepage selectors changed. */
+#living-canvas .canvas-layout>*{min-width:0}
+#living-canvas .canvas-workbench{box-sizing:border-box}
+#living-canvas .canvas-swatches button:focus-visible,#living-canvas button:focus-visible,#sc-archive button:focus-visible,#scArchiveDialog button:focus-visible{outline:2px solid #ffd49b;outline-offset:3px}
+#living-canvas .canvas-picture{max-width:100%}
+#living-canvas .canvas-tools input[type=range]{max-width:100%;touch-action:pan-y}
+#sc-archive .sc-art-grid{position:relative}
+#sc-archive .sc-art-card>div{padding-right:12px;padding-bottom:44px}
+#sc-archive .sc-art-card b{right:12px;bottom:8px}
+#scArchiveDialog .sc-modal-image{touch-action:pan-y}
+@media(max-width:900px){#living-canvas .canvas-layout{grid-template-columns:minmax(0,1fr);max-width:690px}#living-canvas .canvas-workbench{justify-self:stretch;max-width:100%}}
+@media(max-width:700px){#living-canvas .canvas-buttons button{flex:1 1 auto}#living-canvas .canvas-buttons .canvas-play{flex-basis:100%}#living-canvas .canvas-frame-bottom{flex-wrap:wrap}#sc-archive .sc-art-card h3{overflow-wrap:normal}#sc-archive .sc-art-card>div{bottom:8px;left:8px;right:8px}}
