@@ -34,3 +34,7 @@ main .coast-shade{background:linear-gradient(90deg,#091d2be8 0%,#091d2b80 50%,tr
 main .bottom{padding:32px 0 54px}
 @media(max-width:760px){main .hero{min-height:430px;padding:40px 0 32px;align-items:flex-end}main .hero-copy{width:calc(100% - 36px)}main .hero-art img{min-width:740px;right:-35px;animation:none!important}main .hero-shade{background:linear-gradient(0deg,#091d2b 0%,#091d2bd8 29%,#091d2b44 70%,transparent),linear-gradient(90deg,#091d2b55,transparent)}main .hero h1{font-size:clamp(52px,12.7vw,76px)}main .hero-copy>p:not(.eyebrow){font-size:16px;line-height:1.5}main .conversation{padding:12px 0 22px}main .coast img{min-width:740px;right:0}main .location{min-height:0;padding:25px 0 28px}main .coast-shade{background:linear-gradient(0deg,#091d2b,#091d2b88 50%,#091d2b30),linear-gradient(90deg,#091d2bb0,transparent)}main .bottom{padding:24px 0 34px}}
 html.paused main .hero-art img,html.motion-paused main .hero-art img{animation:none!important}
+
+/* Reduce the dark gap seen in the 1440 and 390px actual screenshots. */
+@media(min-width:761px){main .hero{min-height:clamp(425px,32vw,500px);padding:32px 0 27px}main .hero-copy>p:not(.eyebrow){margin:17px 0 8px}main .hero-shade{background:linear-gradient(90deg,#091d2bf0 0%,#091d2ba0 26%,#091d2b18 53%,transparent 73%),linear-gradient(0deg,#091d2b,transparent 22%)}}
+@media(max-width:760px){main .hero{min-height:365px;padding:25px 0 17px}main .hero-copy>p:not(.eyebrow){margin:16px 0 8px}}

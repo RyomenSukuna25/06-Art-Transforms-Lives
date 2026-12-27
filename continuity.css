@@ -57,3 +57,9 @@ main>#events{background:transparent;isolation:isolate}
 @media(min-width:761px) and (max-width:1050px){#home h1{font-size:clamp(51px,6.4vw,75px)!important}#home .hero-inner{padding-top:110px}#home .hero-camera img{object-position:64% 12%}}
 @media(max-width:760px){#home.hero{display:flex;flex-direction:column;align-items:stretch;min-height:0;padding-bottom:10px}#home .hero-inner{width:calc(100% - 36px);padding-top:calc(var(--shell-height) + 24px);padding-bottom:0;margin-bottom:0}#home h1{max-width:none;font-size:clamp(43px,11.4vw,71px)!important;line-height:.99;margin-block:12px}#home .hero-sub{max-width:38ch!important;font-size:15px!important;line-height:1.55!important}#home .hero-camera{order:1;position:relative;inset:auto;width:100%;aspect-ratio:1.15;min-height:0;mask-image:linear-gradient(0deg,transparent,#000 12%,#000 88%,transparent)}#home .hero-camera img{height:100%;width:100%;object-fit:cover;object-position:right 9%;animation:none}#home .hero-credit{bottom:7px;right:18px;font-size:8px}#home .hero-atmosphere{display:none}#home .hero-lens,#home .hero-glints{display:none}}
 @media(prefers-reduced-motion:reduce){#home .hero-camera img{animation:none!important}}
+
+/* Fine framing after reviewing the 1440px browser render. */
+@media(min-width:761px){#home .hero-camera{top:var(--shell-height)}#home .hero-camera img{object-position:center top;animation:hero-breath-r5 26s ease-in-out infinite alternate;transform-origin:70% 0%}#home .hero-inner{padding-bottom:48px}}
+@keyframes hero-breath-r5{from{transform:scale(1)}to{transform:scale(1.035)}}
+.motion-paused #home .hero-camera img{animation:none!important}
+@media(prefers-reduced-motion:reduce){#home .hero-camera img{animation:none!important}}
