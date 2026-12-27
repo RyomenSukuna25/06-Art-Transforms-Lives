@@ -1,0 +1,16 @@
+/* One shared full-width transition layer. Each band is outside the adjacent
+   section's clipping/stacking context, never a canvas inside the next section. */
+main{isolation:isolate}
+.flow-join{position:relative;isolation:isolate;display:block;z-index:7;pointer-events:none;width:100%;height:clamp(74px,8.3vw,132px);margin:0;overflow:visible;line-height:0}
+.flow-join svg{display:block;width:100%;height:100%;overflow:visible;pointer-events:none}
+.flow-join.flow-dark{margin-block:-25px;z-index:9}
+.flow-join.flow-dark svg{filter:drop-shadow(0 0 9px #ffca8130)}
+.flow-join.flow-cream-in,.flow-join.flow-cream-out{height:clamp(74px,8.3vw,132px);margin-block:-1px}
+.flow-join .fabric-core{opacity:.76}.flow-join .fabric-sheer{opacity:.62}.flow-join .fabric-glow{opacity:.28}
+.flow-join .fabric-edge{fill:none;stroke-width:1.5;vector-effect:non-scaling-stroke}
+.flow-join .fabric-highlight{fill:none;stroke:#ffe7b1;stroke-width:2.3;vector-effect:non-scaling-stroke;opacity:.9}
+.cream-chapter{margin:0!important;padding:0!important}
+.cream-chapter .chapter-curve{display:none!important}
+body .nav{z-index:100!important}
+@media(max-width:760px){.flow-join{height:74px}.flow-join.flow-dark{margin-block:-17px}.flow-join.flow-cream-in,.flow-join.flow-cream-out{height:74px}}
+@media(prefers-reduced-motion:reduce){.flow-join *{animation:none!important}}

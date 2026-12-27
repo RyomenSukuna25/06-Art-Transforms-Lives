@@ -29,3 +29,15 @@ body .site-footer .footbottom button{color:inherit;background:none;border:0;padd
 @media(max-width:350px){body .nav .brand span{font-size:15px}body .nav .brand-seal{width:31px;height:31px}body .nav .gold svg{display:none}body .nav{padding-inline:9px}}
 
 body .nav .menu:focus-visible,body .nav a:focus-visible{outline:2px solid #f4c17d;outline-offset:3px}body .site-footer .footlinks a{overflow-wrap:anywhere}body .site-footer .brand span{white-space:normal}body .site-footer .footbottom a{padding:8px 0}body .site-footer .footbottom{align-items:center}
+
+/* Same exact fixed navigation geometry and mobile control IDs on both pages. */
+body .nav{height:var(--shell-height);min-height:var(--shell-height);box-sizing:border-box;position:fixed!important;top:0!important;left:0;right:0;z-index:100;background:#091d2bf2!important;flex-wrap:nowrap}
+body .nav nav{font-size:clamp(11px,.9vw,13px);flex-shrink:1;min-width:0}
+body .nav nav a{line-height:1.4;font-weight:400;max-width:none}
+body .nav .gold{box-shadow:none}
+body .nav .brand-seal{border:0;background:transparent}
+body .nav .brand>span{font:22px/1.05 var(--serif)}
+body .nav .brand>span small{font:8px/1.7 var(--sans)}
+@media(max-width:1280px){body .nav #menu,body .nav .menu{display:block!important}body .nav nav{font-size:15px}}
+@media(max-width:700px){body .nav .brand>span{font-size:17px}body .nav .brand>span small{font-size:7px}}
+@media(max-width:350px){body .nav .brand>span{font-size:15px}}
