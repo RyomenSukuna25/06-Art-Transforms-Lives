@@ -1,0 +1,112 @@
+[
+  {
+    "width": 1920,
+    "height": 1080,
+    "touch": false,
+    "overflow": 0,
+    "badImages": 0,
+    "columns": "539.25px 929.75px",
+    "formBounds": 929.75,
+    "fullHeight": 2894,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "touch": false,
+    "overflow": 0,
+    "badImages": 0,
+    "columns": "459.875px 792.922px",
+    "formBounds": 792.921875,
+    "fullHeight": 2739,
+    "errors": []
+  },
+  {
+    "width": 1280,
+    "height": 800,
+    "touch": false,
+    "overflow": 0,
+    "badImages": 0,
+    "columns": "408.781px 704.812px",
+    "formBounds": 704.8125,
+    "fullHeight": 2524,
+    "errors": []
+  },
+  {
+    "width": 1024,
+    "height": 768,
+    "touch": false,
+    "overflow": 0,
+    "badImages": 0,
+    "columns": "327.234px 564.234px",
+    "formBounds": 564.234375,
+    "fullHeight": 2264,
+    "errors": []
+  },
+  {
+    "width": 980,
+    "height": 1800,
+    "touch": true,
+    "overflow": 0,
+    "badImages": 0,
+    "columns": "932px",
+    "formBounds": 932,
+    "fullHeight": 3240,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "touch": true,
+    "overflow": 0,
+    "badImages": 0,
+    "columns": "720px",
+    "formBounds": 720,
+    "fullHeight": 3108,
+    "errors": []
+  },
+  {
+    "width": 430,
+    "height": 932,
+    "touch": true,
+    "overflow": 0,
+    "badImages": 0,
+    "columns": "394px",
+    "formBounds": 394,
+    "fullHeight": 3510,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "touch": true,
+    "overflow": 0,
+    "badImages": 0,
+    "columns": "354px",
+    "formBounds": 354,
+    "fullHeight": 3511,
+    "errors": []
+  },
+  {
+    "width": 360,
+    "height": 640,
+    "touch": true,
+    "overflow": 0,
+    "badImages": 0,
+    "columns": "324px",
+    "formBounds": 324,
+    "fullHeight": 3608,
+    "errors": []
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "touch": true,
+    "overflow": 0,
+    "badImages": 0,
+    "columns": "292px",
+    "formBounds": 292,
+    "fullHeight": 3834,
+    "errors": []
+  }
+]
