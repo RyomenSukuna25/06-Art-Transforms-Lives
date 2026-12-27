@@ -1,0 +1,49 @@
+name: Contact page QA
+on:
+  push:
+    branches: ['review/contact-connect']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  contact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Bundle licensed landscape photography
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p contact/assets
+          if [ ! -s contact/assets/konkan-river.webp ] || [ ! -s contact/assets/ratnagiri-sunset.webp ]; then
+            curl --fail --location --retry 3 -A 'OtariAaiWebsite/1.0 (public charitable foundation website asset)' 'https://upload.wikimedia.org/wikipedia/commons/3/36/Vashishti_river_as_seen_from_the_Parshuram_ghats.jpg' -o /tmp/konkan.jpg
+            curl --fail --location --retry 3 -A 'OtariAaiWebsite/1.0 (public charitable foundation website asset)' 'https://upload.wikimedia.org/wikipedia/commons/7/77/Ratnagiri_%2CMaharashtra%2C_India.jpg' -o /tmp/ratnagiri.jpg
+            python -m pip install pillow
+            python -c "from PIL import Image, ImageOps; from pathlib import Path; [(lambda im,name: (im.thumbnail((2000,1600)), im.save('contact/assets/'+name, 'WEBP', quality=86, method=6)))(ImageOps.exif_transpose(Image.open('/tmp/'+src+'.jpg')).convert('RGB'),name) for src,name in [('konkan','konkan-river.webp'),('ratnagiri','ratnagiri-sunset.webp')]]"
+          fi
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - run: node qa/contact-responsive.mjs
+      - name: Commit tested local assets
+        if: github.ref == 'refs/heads/review/contact-connect'
+        shell: bash
+        run: |
+          git add contact/assets/*.webp
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Bundle verified licensed Konkan landscape assets'
+            git push origin HEAD:review/contact-connect
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: contact-responsive-qa
+          path: contact-qa/
+          if-no-files-found: warn
