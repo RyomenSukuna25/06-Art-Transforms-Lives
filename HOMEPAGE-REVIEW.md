@@ -1,0 +1,5 @@
+# Homepage review — Sacred Canvas inserts
+Base production: 4e18eb98e35a84d39e972de6b7027c7bdf6f1e2d
+Sacred Canvas: e3c72ce9853360b0d60557a1cd842a5ff9522e49
+
+Only two sections are added, after #journey and #gallery. Original production HTML is byte-identical after removal of the two new sections, stylesheet/script references, and separate modal. Existing CSS/JS, hero, intro, navigation, footer and all seven subpages unchanged. The original Sacred Canvas brush algorithm and portrait WebP are copied, with isolated helpers and a pause-motion guard. The original three archive cards retain their imagery and category labels; their responsive gallery/lightbox is isolated to avoid colliding with production's gallery. Counts are original mock values pending client verification. The secondary artwork studies are illustrative. No new media, donation or programme sections. This is a review branch only, not published. Existing 06-live-preview.html remains the older preview; open index.html in the extracted ZIP for this revision.
