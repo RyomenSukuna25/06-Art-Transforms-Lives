@@ -30,6 +30,7 @@ jobs:
       - run: npm install --no-save playwright
       - run: npx playwright install --with-deps chromium
       - run: node qa/contact-responsive.mjs
+      - run: node qa/contact-preview.mjs
       - name: Commit tested local assets
         if: github.ref == 'refs/heads/review/contact-connect'
         shell: bash
