@@ -46,7 +46,7 @@ html.motion-paused .cc-page .cc-hero-photo,html.motion-paused .cc-page .cc-wave-
 .cc-location-content{grid-template-columns:minmax(0,.95fr) minmax(0,1.1fr);max-width:950px}
 .cc-map{max-width:390px;width:100%}.cc-map-stage{position:relative;aspect-ratio:390/270}
 .cc-region-outline{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 0 14px #e7af6244);display:block}
-.cc-map-pin{position:absolute;left:17%;top:65%;width:48px;height:48px;transform:translate(-50%,-50%);border:1px solid #f2c07b88;background:#091f2d99;display:grid;place-items:center;border-radius:50%;cursor:pointer;color:#ffcf85;z-index:2;box-shadow:0 0 20px #efb66a66;transition:background .2s}
+.cc-map-pin{position:absolute;left:21.415%;top:66.076%;width:48px;height:48px;transform:translate(-50%,-50%);border:1px solid #f2c07b88;background:#091f2d99;display:grid;place-items:center;border-radius:50%;cursor:pointer;color:#ffcf85;z-index:2;box-shadow:0 0 20px #efb66a66;transition:background .2s}
 .cc-map-pin span{width:12px;height:12px;border-radius:50%;background:#ffe5a8;box-shadow:0 0 16px #ffd391;animation:cc-dot 2.4s infinite}
 .cc-map-pin:hover,.cc-map-pin:focus-visible{background:#8b6434}.cc-region-info{position:absolute;left:28%;bottom:12%;width:min(225px,70%);padding:13px;background:#061c28f5;border:1px solid #e9bb7c;border-radius:9px;z-index:3;box-shadow:0 8px 30px #0006;font-size:12px}
 .cc-region-info strong,.cc-region-info span,.cc-region-info a{display:block}.cc-region-info span{color:#bed2d6;margin:4px 0}.cc-region-info a{color:#f5c67e;min-height:30px}
