@@ -22,11 +22,11 @@ const widths=[[1920,1080],[1440,900],[1280,800],[1024,768],[768,1024],[430,932],
 try{
 for(const [width,height] of widths){
  const page=await browser.newPage({viewport:{width,height},isMobile:width<=430,hasTouch:width<=430,deviceScaleFactor:1,reducedMotion:'reduce'});
- const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ const errors=[];page.on('pageerror',e=>{errors.push(e.message);console.error('PAGE ERROR',width,e.stack)});
  const failed=[];page.on('response',r=>{if(r.url().startsWith(url)&&r.status()>=400&&!r.url().endsWith('favicon.ico'))failed.push(r.url())});
  await page.goto(url,{waitUntil:'load'});
  const skip=page.locator('.intro-skip');if(await skip.isVisible())await skip.click();
- await page.locator('#canvasTools').waitFor({state:'visible',timeout:15000});
+ await page.locator('#canvasTools').waitFor({state:'visible',timeout:10000}).catch(async e=>{console.error('INIT',await page.locator('#canvasPortrait').evaluate(i=>({loaded:i.complete,width:i.naturalWidth})),errors,failed);await page.screenshot({path:'qa-artifacts/init-failure.png'});throw e});
  await page.evaluate(async()=>{await document.fonts.ready;for(const img of document.images){img.loading='eager';await img.decode().catch(()=>{})}});
  const overflow=await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth);
  assert(overflow<=1,'horizontal overflow '+width+': '+overflow);
@@ -43,8 +43,8 @@ for(const [width,height] of widths){
   const fig=page.locator('#canvasPicture'),reset=page.locator('#canvasReset'),undo=page.locator('#canvasUndo');
   const pixels=()=>page.locator('#canvasPaint').evaluate(c=>c.toDataURL());
   await reset.click();await page.waitForTimeout(200);
-  for(let i=0;i<5;i++){await page.locator('[data-brush="'+i+'"]').click();await fig.scrollIntoViewIfNeeded();const before=await pixels(),b=await fig.boundingBox();
-   if(width===390){if(await page.locator('#canvasTouch').getAttribute('aria-pressed')!=='true')await page.locator('#canvasTouch').click();await fig.scrollIntoViewIfNeeded();await fig.tap({position:{x:Math.round(b.width*.70),y:Math.round(b.height*.55)}});}
+  for(let i=0;i<5;i++){await page.locator('[data-brush="'+i+'"]').click();await fig.scrollIntoViewIfNeeded();const before=await pixels();let b=await fig.boundingBox();
+   if(width===390){if(await page.locator('#canvasTouch').getAttribute('aria-pressed')!=='true')await page.locator('#canvasTouch').click();await fig.scrollIntoViewIfNeeded();b=await fig.boundingBox();await fig.tap({position:{x:Math.round(b.width*.70),y:Math.round(b.height*.55)}});}
    else {await page.mouse.move(b.x+b.width*.65,b.y+b.height*.45);await page.mouse.down();await page.mouse.move(b.x+b.width*.83,b.y+b.height*.60,{steps:8});await page.mouse.up();}
    await page.waitForTimeout(130);assert.notEqual(await pixels(),before,'brush '+i+' '+width);assert(await undo.isEnabled());await undo.click();await page.waitForTimeout(130);assert.equal(await pixels(),before,'undo '+i+' '+width);
   }
