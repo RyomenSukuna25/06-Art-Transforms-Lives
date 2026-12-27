@@ -1,0 +1,15 @@
+/* Contact uses the same shell and atmospheric palette as Home. */
+body{background:#091d2b;color:#fcf4e6;font-family:var(--sans)}
+main{padding-top:var(--shell-height);background:linear-gradient(#091d2b,#102b40,#091d2b)}
+main .wrap{width:min(1360px,calc(100% - 80px));margin-inline:auto}
+main .hero{background:#091d2b}
+main .hero-shade{background:linear-gradient(90deg,#091d2bee 0%,#091d2b90 34%,transparent 75%),linear-gradient(0deg,#091d2b,transparent 27%)}
+main .conversation,main .bottom{background:radial-gradient(ellipse at 70% 30%,#23465755,transparent 70%),linear-gradient(#091d2b,#102b40 50%,#091d2b)}
+main .form-panel{background:linear-gradient(145deg,#173747e8,#091d2bf5);border:1px solid #e9b97785;box-shadow:0 20px 60px #04142150}
+main .form-panel input:not([type=radio]):not([type=checkbox]),main textarea{background:#102b40;border-color:#d8bb8055}
+main .submit{border-radius:100px;background:linear-gradient(115deg,#ffda9f,#e9a64e)}
+main .location{background:#091d2b}
+main .coast-shade{background:linear-gradient(90deg,#091d2be8,#091d2b60 55%,transparent),linear-gradient(0deg,#091d2b,transparent 30%,transparent 75%,#091d2b)}
+main .visit{background:transparent}
+main .bottom .faq details{background:#102b4060}
+@media(max-width:760px){main .wrap{width:calc(100% - 36px)}main .hero{min-height:450px;padding-bottom:52px}main .hero h1{font-size:clamp(52px,13vw,76px)}main .hero-copy>p:not(.eyebrow){font-size:16px;line-height:1.55}main .contact-grid,main .location-grid,main .bottom-grid{grid-template-columns:minmax(0,1fr);gap:24px}main .conversation{padding:14px 0 45px}main .contact dl{display:block}main .detail{padding-block:12px!important}main .form-panel{padding:20px 16px}main .fields{grid-template-columns:minmax(0,1fr)}main .choices{grid-template-columns:minmax(0,1fr);gap:3px}main .choice{min-height:44px;font-size:15px!important}main .location{padding:20px 0 50px}main .map-art{max-width:270px}main .visit{padding:16px 0 0;border-left:0;border-top:1px solid #e9b97755}main .location-actions button{min-height:44px}main .bottom{padding:24px 0 50px}main .faq summary{min-height:48px}main .coast-shade{background:linear-gradient(90deg,#091d2bb0,#091d2b40),linear-gradient(0deg,#091d2b,transparent 70%,#091d2b)}}

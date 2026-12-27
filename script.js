@@ -125,7 +125,7 @@ $("#replay-intro")?.addEventListener("click", () => window.replayOtariOpening?.(
     document.documentElement.style.setProperty('--pin-top', top + 'px');
     for (const [el, layout] of layouts) {
       el.classList.remove('mobile-pinned');
-      const enabled = !still() && available >= 300;
+      const enabled = !still() && available >= 420 && innerWidth > 760 && matchMedia('(pointer:fine)').matches;
       el.classList.toggle('pin-ready', enabled);
       el.classList.toggle('pin-short', enabled && (available < 650 || innerWidth < 800));
       el.classList.toggle('pin-tiny', enabled && (available < 500 || (innerWidth <= 760 && available < 560)));

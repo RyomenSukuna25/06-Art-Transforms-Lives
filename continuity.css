@@ -1,0 +1,21 @@
+/* Continuity pass: keep the original artwork and interactive stages. */
+main{background:#091d2b}
+main>.section,main>.sc-insert{--chapter-light:radial-gradient(ellipse at 72% 42%,#31546670,transparent 65%)}
+#journey,#gallery,#mission,#experience,#impact,#events,#journal,#vision,#living-canvas,#sc-archive{background:var(--chapter-light),linear-gradient(180deg,#091d2b,#102b40 48%,#091d2b)}
+#living-canvas,#sc-archive{border:0;padding-inline:max(5%,calc((100% - 1360px)/2));padding-block:clamp(48px,6vw,90px)}
+#living-canvas:before{display:none}#living-canvas .canvas-bg{opacity:.15;mask-image:linear-gradient(transparent,#000 25%,#000 75%,transparent)}
+#living-canvas .canvas-topline,#living-canvas .canvas-closing{border-color:#f4c17d30}
+#living-canvas .canvas-editorial h2{font-size:clamp(42px,5.1vw,76px);line-height:1.04}
+#living-canvas .canvas-workbench{border-radius:18px 48px 18px 18px;background:linear-gradient(145deg,#19394a,#091d2b);box-shadow:0 22px 70px #04142170;padding:14px}
+#living-canvas .canvas-picture{border-radius:8px 34px 8px 8px}
+#sc-archive .sc-art-card{border-radius:8px 28px 8px 8px}
+#sc-archive .sc-section-label{margin-bottom:24px}
+#sc-archive .sc-art-card>div{background:linear-gradient(0deg,#071824f5,#071824b0 65%,transparent)}
+#work,#philosophy{background:radial-gradient(ellipse at 15% 35%,#fff4df,#eed6b8 80%);color:#251e19}
+#work:before,#philosophy:before{content:'';position:absolute;left:0;right:0;top:-1px;height:clamp(22px,4vw,62px);background:#091d2b;clip-path:polygon(0 0,100% 0,100% 25%,85% 55%,70% 75%,55% 50%,40% 20%,25% 35%,10% 70%,0 85%);pointer-events:none;z-index:2}
+.concept-thread{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:clamp(24px,4vw,60px);pointer-events:none;z-index:5;overflow:visible;opacity:.75}
+.concept-thread path{fill:none;stroke:#e9bc80;stroke-width:1;vector-effect:non-scaling-stroke}
+.concept-thread .thread-light{stroke:#ffe4ae;stroke-width:2;stroke-dasharray:.11 .89;animation:thread-travel 10s linear infinite;filter:drop-shadow(0 0 5px #ffd18a)}
+@keyframes thread-travel{to{stroke-dashoffset:-1}}
+@media(max-width:760px){main .wrap,main .hero-inner{width:calc(100% - 36px);max-width:100%;margin-inline:auto}main .section:not(.hero):not(.support){padding-block:40px 50px}main h2{font-size:clamp(34px,9vw,48px);line-height:1.06}main p:not(.eyebrow):not(.micro){line-height:1.6}main .eyebrow{font-size:10px;letter-spacing:.16em}main .hero{min-height:700px;height:auto}main .hero-inner{padding-top:calc(var(--shell-height) + 28px)}main .hero h1{font-size:clamp(43px,11vw,70px)!important;line-height:.98}main .hero-sub{font-size:15px!important;max-width:35ch!important}main .hero-camera{top:330px;bottom:0}main .hero-camera img{object-position:74% center}main .hero-credit{font-size:8px;bottom:8%;right:5%}main .scrollhint{display:none}main .journey-layout,main .gallerygrid{position:relative!important;top:auto!important;height:auto!important;min-height:0!important;grid-template-columns:minmax(0,1fr)!important;gap:24px!important}main .journey,main .gallery{height:auto!important;min-height:0!important}main .journey-visual{height:clamp(260px,85vw,440px);width:100%;order:0}main .timeline-tabs button{min-height:48px}main .gallery-center{height:340px;max-width:100%}main .gallery .controls button{min-width:44px;min-height:44px}main .pin-meter{display:none!important}#living-canvas,#sc-archive{padding-inline:18px;padding-block:42px 52px}#living-canvas .canvas-layout{padding-block:24px;gap:20px}#living-canvas .canvas-editorial h2{font-size:clamp(40px,10vw,58px)}#living-canvas .canvas-workbench{padding:10px}#living-canvas .canvas-buttons button,#living-canvas .brush-modes button{font-size:13px;min-height:44px}#living-canvas .canvas-editorial-note,#brushHelp,#canvasHint{font-size:12px}#sc-archive .sc-art-card{flex-basis:88%;height:clamp(260px,85vw,380px)}main .section .outline,main .section .gold{min-height:44px}main .concept-thread{height:24px}}
+@media(prefers-reduced-motion:reduce){.concept-thread .thread-light{animation:none}}.motion-paused .concept-thread .thread-light{animation:none}

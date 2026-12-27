@@ -605,7 +605,7 @@
     </style>
     <link rel="stylesheet" href="sacred-inserts.css">
     <script defer src="sacred-inserts.js"></script>
-</head>
+<link rel="stylesheet" href="shared-shell.css"><link rel="stylesheet" href="continuity.css"></head>
 
 <body>
     <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
@@ -974,7 +974,7 @@
 <div class="canvas-bg" aria-hidden="true"></div><div class="canvas-topline"><span>INTERACTIVE ATELIER / 01</span><span>THE ART OF BEGINNING AGAIN</span></div>
 <div class="canvas-layout"><div class="canvas-editorial"><div class="eyebrow">AN EXPERIENCE IN COLOUR <i></i></div><h2 id="canvas-heading">Bring life<br>back to <em>colour.</em></h2><p class="canvas-lead">Some beginnings arrive later than others.</p><p>Inspired by Otari Aai’s creative awakening at 65, this interactive portrait invites you to rediscover the joy of making — one brushstroke at a time.</p><a class="canvas-jump under" href="#canvas-workbench">Pick up the brush <span>↘</span></a><div class="brush-palette" id="brushPalette" hidden><span class="brush-label">CHOOSE A BRUSH <output id="brushName">Rose · round</output></span><div class="canvas-swatches" role="group" aria-label="Brush palette"><button type="button" data-brush="0" style="--pigment:#af4b53" aria-label="Rose round brush" aria-pressed="true"></button><button type="button" data-brush="1" style="--pigment:#dd8e4a" aria-label="Ochre flat brush" aria-pressed="false"></button><button type="button" data-brush="2" style="--pigment:#cbb17b" aria-label="Gold wash brush" aria-pressed="false"></button><button type="button" data-brush="3" style="--pigment:#5a655f" aria-label="Sage dry brush" aria-pressed="false"></button><button type="button" data-brush="4" style="--pigment:#443333" aria-label="Umber detail brush" aria-pressed="false"></button></div><div class="brush-modes" role="group" aria-label="Painting medium"><button type="button" data-medium="restore" aria-pressed="true">Restore colour</button><button type="button" data-medium="glaze" aria-pressed="false">Pigment glaze</button></div><p id="brushHelp">Choose a brush, then drag on the portrait. Each brush has its own shape and texture. Glaze adds a translucent pigment.</p></div><small class="canvas-editorial-note">A digital interpretation of the original photograph.<br>Not a reconstruction of a historical event.</small></div>
 <div class="canvas-workbench" id="canvas-workbench"><div class="canvas-frame-top"><span><i></i> THE LIVING PORTRAIT</span><span>STUDY No. 65</span></div><figure class="canvas-picture" id="canvasPicture"><img id="canvasPortrait" draggable="false" src="assets/sacred-canvas/portrait.webp" alt="Original portrait of Otari Aai wearing a magenta sari and glasses" loading="eager"><canvas id="canvasPaint" aria-hidden="true"></canvas><canvas id="canvasGlaze" aria-hidden="true"></canvas><div class="canvas-brush-cursor" aria-hidden="true"></div><div class="canvas-photo-label"><span>01 — ORIGINAL PORTRAIT</span><span>COLOUR STUDY</span></div></figure><div class="canvas-tools" id="canvasTools" hidden><div class="canvas-slider-row"><label for="canvasRange">Colour sweep</label><output id="canvasPercent" for="canvasRange">18%</output></div><input id="canvasRange" type="range" min="0" max="100" value="18" aria-describedby="canvasHint"><div class="canvas-buttons"><button id="canvasPlay" class="canvas-play" type="button"><span aria-hidden="true">▷</span> Guided reveal</button><button id="canvasTouch" type="button" aria-pressed="false">Paint mode</button><button id="canvasUndo" type="button" disabled>Undo</button><button id="canvasReset" type="button" aria-label="Reset portrait">↻ Reset</button></div><p id="canvasHint">Drag across the portrait to paint. Or move the slider to reveal the original colours.</p></div><div class="canvas-frame-bottom"><span>ORIGINAL PHOTOGRAPH · ARTISTIC COLOUR REVEAL</span><span>OA / 65</span></div></div></div>
-<div class="canvas-closing"><span>EVERY STROKE IS A NEW POSSIBILITY.</span><a href="#sc-archive">Continue to the art archive <span>→</span></a></div></section>
+<div class="canvas-closing"><span>EVERY STROKE IS A NEW POSSIBILITY.</span><a href="#sc-archive">Continue to the art archive <span>→</span></a></div><svg class="concept-thread" aria-hidden="true" viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0 35 C220 65 360 4 650 27 S1080 58 1440 12"/><path d="M0 42 C220 72 360 11 650 34 S1080 65 1440 19" opacity=".35"/><path class="thread-light" pathLength="1" d="M0 35 C220 65 360 4 650 27 S1080 58 1440 12"/></svg></section>
     
         <section class="gallery section" id="gallery">
             <div class="wrap gallerygrid">
@@ -1012,7 +1012,7 @@
                 </div>
             </div>
         </section>
-    <section class="sc-archive sc-insert" id="sc-archive"><div class="sc-section-label"><span>02</span> ART &amp; ARCHIVE</div><div class="archive-layout"><div class="sc-archive-intro"><h2>A Lifelong <em>Expression.</em></h2><p>A collection of paintings, sculptures and exhibition memories that bring the language of art to life.</p><button class="sc-under" data-sc-open="0">Explore the Archive →</button></div><div class="sc-art-grid"><button class="sc-art-card" data-sc-open="0"><img src="assets/sacred-canvas/painting.webp" alt="Illustrative abstract painting" loading="lazy"><div><small>01 / PAINT &amp; COLOUR</small><h3>Paintings</h3><span>21 works listed</span><b>↗</b></div></button><button class="sc-art-card" data-sc-open="1"><img src="assets/sacred-canvas/sculpture.webp" alt="Illustrative clay sculpture" loading="lazy"><div><small>02 / CLAY &amp; FORM</small><h3>Sculptures</h3><span>5 works listed</span><b>↗</b></div></button><button class="sc-art-card" data-sc-open="2"><img src="assets/sacred-canvas/gallery.webp" alt="Illustrative exhibition interior" loading="lazy"><div><small>03 / THE EXHIBITION</small><h3>First Exhibition</h3><span>11 items listed</span><b>↗</b></div></button></div></div><div class="sc-archive-controls" aria-label="Archive controls"><button class="sc-round" id="scArchivePrev" aria-label="Previous collection">←</button><span id="scArchivePosition">01 / 03</span><button class="sc-round" id="scArchiveNext" aria-label="Next collection">→</button></div><p class="sc-asset-note">Illustrative collection imagery. Listed counts are from the original design brief and await confirmation.</p></section>
+    <section class="sc-archive sc-insert" id="sc-archive"><div class="sc-section-label"><span>02</span> ART &amp; ARCHIVE</div><div class="archive-layout"><div class="sc-archive-intro"><h2>A Lifelong <em>Expression.</em></h2><p>A collection of paintings, sculptures and exhibition memories that bring the language of art to life.</p><button class="sc-under" data-sc-open="0">Explore the Archive →</button></div><div class="sc-art-grid"><button class="sc-art-card" data-sc-open="0"><img src="assets/sacred-canvas/painting.webp" alt="Illustrative abstract painting" loading="lazy"><div><small>01 / PAINT &amp; COLOUR</small><h3>Paintings</h3><span>21 works listed</span><b>↗</b></div></button><button class="sc-art-card" data-sc-open="1"><img src="assets/sacred-canvas/sculpture.webp" alt="Illustrative clay sculpture" loading="lazy"><div><small>02 / CLAY &amp; FORM</small><h3>Sculptures</h3><span>5 works listed</span><b>↗</b></div></button><button class="sc-art-card" data-sc-open="2"><img src="assets/sacred-canvas/gallery.webp" alt="Illustrative exhibition interior" loading="lazy"><div><small>03 / THE EXHIBITION</small><h3>First Exhibition</h3><span>11 items listed</span><b>↗</b></div></button></div></div><div class="sc-archive-controls" aria-label="Archive controls"><button class="sc-round" id="scArchivePrev" aria-label="Previous collection">←</button><span id="scArchivePosition">01 / 03</span><button class="sc-round" id="scArchiveNext" aria-label="Next collection">→</button></div><p class="sc-asset-note">Illustrative collection imagery. Listed counts are from the original design brief and await confirmation.</p><svg class="concept-thread" aria-hidden="true" viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0 35 C220 65 360 4 650 27 S1080 58 1440 12"/><path d="M0 42 C220 72 360 11 650 34 S1080 65 1440 19" opacity=".35"/><path class="thread-light" pathLength="1" d="M0 35 C220 65 360 4 650 27 S1080 58 1440 12"/></svg></section>
     
         <section aria-labelledby="mission-title" class="mission-scene section" id="mission">
             <div aria-hidden="true" class="mission-atmosphere"></div>
@@ -1045,7 +1045,7 @@
                             roots</button></div>
                 </div>
             </div>
-        </section>
+        <svg class="concept-thread" aria-hidden="true" viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0 35 C220 65 360 4 650 27 S1080 58 1440 12"/><path d="M0 42 C220 72 360 11 650 34 S1080 65 1440 19" opacity=".35"/><path class="thread-light" pathLength="1" d="M0 35 C220 65 360 4 650 27 S1080 58 1440 12"/></svg></section>
         <section aria-labelledby="experience-title" class="exhibition-passage section" id="experience">
             <div class="passage-photo"><img alt="Illustrative photorealistic art exhibition interior" loading="lazy"
                     src="assets/exhibition.webp" /></div>
@@ -1059,7 +1059,7 @@
                         <use href="#arrow"></use>
                     </svg></button><span class="passage-label">EXHIBITION CONCEPT · ILLUSTRATIVE IMAGERY</span>
             </div>
-        </section>
+        <svg class="concept-thread" aria-hidden="true" viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0 35 C220 65 360 4 650 27 S1080 58 1440 12"/><path d="M0 42 C220 72 360 11 650 34 S1080 65 1440 19" opacity=".35"/><path class="thread-light" pathLength="1" d="M0 35 C220 65 360 4 650 27 S1080 58 1440 12"/></svg></section>
         <section class="work section" id="work">
             <div class="wrap workgrid">
                 <div class="workimage reveal purpose-image"><img alt="Seal-derived portrait of Otari Aai" loading="lazy"
@@ -1173,7 +1173,7 @@
                     </figure>
                 </div>
             </div>
-        </section>
+        <svg class="concept-thread" aria-hidden="true" viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0 35 C220 65 360 4 650 27 S1080 58 1440 12"/><path d="M0 42 C220 72 360 11 650 34 S1080 65 1440 19" opacity=".35"/><path class="thread-light" pathLength="1" d="M0 35 C220 65 360 4 650 27 S1080 58 1440 12"/></svg></section>
         <section class="events section" id="events">
             <div class="wrap eventgrid">
                 <div class="reveal">
@@ -1192,7 +1192,7 @@
                     </div><button aria-label="View event details" data-dialog="events">→</button>
                 </div>
             </div>
-        </section>
+        <svg class="concept-thread" aria-hidden="true" viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0 35 C220 65 360 4 650 27 S1080 58 1440 12"/><path d="M0 42 C220 72 360 11 650 34 S1080 65 1440 19" opacity=".35"/><path class="thread-light" pathLength="1" d="M0 35 C220 65 360 4 650 27 S1080 58 1440 12"/></svg></section>
         <section class="journal section" id="journal">
             <div class="wrap">
                 <div class="journal-head reveal">
@@ -1221,7 +1221,7 @@
                         </div>
                     </button></div>
             </div>
-        </section>
+        <svg class="concept-thread" aria-hidden="true" viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0 35 C220 65 360 4 650 27 S1080 58 1440 12"/><path d="M0 42 C220 72 360 11 650 34 S1080 65 1440 19" opacity=".35"/><path class="thread-light" pathLength="1" d="M0 35 C220 65 360 4 650 27 S1080 58 1440 12"/></svg></section>
         <section aria-label="Our vision" class="manifesto section" id="vision">
             <div class="wrap">
                 <p class="eyebrow">THE INVITATION</p>
@@ -1245,7 +1245,7 @@
                     <div><span>03</span><strong>Compassion</strong><small>Carry it forward.</small></div>
                 </div>
             </div>
-        </section>
+        <svg class="concept-thread" aria-hidden="true" viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0 35 C220 65 360 4 650 27 S1080 58 1440 12"/><path d="M0 42 C220 72 360 11 650 34 S1080 65 1440 19" opacity=".35"/><path class="thread-light" pathLength="1" d="M0 35 C220 65 360 4 650 27 S1080 58 1440 12"/></svg></section>
         <section class="support section" id="support"><canvas aria-hidden="true" id="sparkles"></canvas>
             <div class="wrap supportgrid">
                 <div class="reveal">
@@ -1266,7 +1266,7 @@
             </div>
         </section>
     </main>
-    <footer>
+    <footer class="site-footer">
         <div class="wrap footergrid">
             <div><a class="brand" href="./"><img alt="Foundation seal" class="brand-seal"
                         src="assets/official-seal.webp" /><span>OTARI AAI<small>CHARITABLE FOUNDATION</small></span></a>
