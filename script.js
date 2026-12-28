@@ -85,6 +85,11 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-dial
   earthHotspot.addEventListener('pointerdown',e=>e.stopPropagation());earthHotspot.addEventListener('click',()=>selectEarthStory(0));$('.earth-root-label',earthMission).addEventListener('click',()=>selectEarthStory(0));
   document.addEventListener('visibilitychange',()=>{if(document.hidden)earthStopTour()});
   earthMission.dataset.earthMode='roots';
+  // Keep the globe and its story choices adjacent on touch-size layouts.
+  // Move the actual controls rather than duplicate them or reorder tab focus.
+  const missionCompact=matchMedia('(max-width:760px)'),storyPicker=$('.mission-story-picker',earthMission),missionNarrative=$('.mission-narrative',earthMission),missionVisual=$('.mission-visual',earthMission);
+  function placeEarthStories(){if(missionCompact.matches){const note=$('.earth-story-note',missionVisual);missionVisual.insertBefore(storyPicker,note);missionVisual.insertBefore(earthStoryPanel,note)}else{const actions=$('.mission-actions',missionNarrative);missionNarrative.insertBefore(storyPicker,actions);missionNarrative.insertBefore(earthStoryPanel,actions)}}
+  missionCompact.addEventListener('change',placeEarthStories);placeEarthStories();
   // Project geographic coordinates onto the visible hemisphere using the same
   // longitude convention as the existing texture. Split paths at the limb.
   function earthProject(lat,lon,angle,r){const p=lat*Math.PI/180,l=((lon+180)/360-angle)*Math.PI*2;return [r+r*Math.cos(p)*Math.sin(l),r-r*Math.sin(p),Math.cos(p)*Math.cos(l)]}
@@ -99,7 +104,7 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-dial
     const bands=earthStoryIndex===1?4:earthStoryIndex===2?3:4;
     for(let k=0;k<bands;k++){
       const drift=earthStoryIndex===3?((phase+k/bands)%1):0;
-      const base=earthStoryIndex===1?8+k*5:earthStoryIndex===2?10+k*12:7+drift*38;
+      const base=earthStoryIndex===1?11+k*7:earthStoryIndex===2?14+k*16:8+drift*44;
       let pen=false;
       ex.beginPath();
       for(let n=0;n<=100;n++){

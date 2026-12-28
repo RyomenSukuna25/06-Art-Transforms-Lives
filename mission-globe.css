@@ -43,3 +43,5 @@
 @media(prefers-reduced-motion:reduce){#mission .mission-story,#mission .earth-orbit-a::after{animation:none!important}#mission *{transition:none!important}}
 html.motion-paused #mission .mission-story{animation:none!important}
 html:not(.js) #mission .mission-story-picker,html:not(.js) #mission .earth-root-hotspot{display:none}
+
+@media(max-width:760px){#mission .mission-visual{gap:10px}#mission .mission-visual .mission-story-picker,#mission .mission-visual .mission-story{width:100%;max-width:430px}#mission .mission-visual .mission-story-picker{margin:4px 0 0}#mission .mission-visual .mission-story{margin:0 0 2px;min-height:110px}#mission .mission-visual .earth-story-note{margin-top:0}#mission .mission-narrative .mission-actions{margin-bottom:4px}#mission .earth-controls{margin-bottom:3px}}
