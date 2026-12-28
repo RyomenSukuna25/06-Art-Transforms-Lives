@@ -1,0 +1,29 @@
+name: Mission globe review
+on:
+  push:
+    branches: ['review/mission-globe']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - run: node qa/mission-globe.mjs
+      - run: node qa/approval-preview.mjs
+      - run: git archive --format=zip --output=approval-qa/06-Art-Transforms-Lives.zip HEAD
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mission-globe-review
+          path: approval-qa/
+          if-no-files-found: warn

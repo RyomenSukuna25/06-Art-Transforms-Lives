@@ -55,12 +55,75 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-dial
   // Equirectangular map projected into a sphere; Chiplun is an approximate geographic marker.
   const rootLon = 73.52, rootLat = 17.53, rootAngle = (rootLon + 180) / 360;
   let globeAngle = rootAngle, globeTarget = rootAngle, globeTouched = false, globeDrag = null;
+
+  // A single geographic origin; the three patterns are symbolic, not routes or branches.
+  const earthMission = $('#mission'), earthHotspot = $('.earth-root-hotspot',earthMission);
+  const earthStories = [
+    {id:'roots', title:'A place to begin.', copy:'Chiplun, in the Konkan region, is the place we return to: a story of creativity, encouragement and service.', link:'Discover our roots', href:'contact/', coordinate:'A PLACE TO BEGIN', offset:0, color:[255,213,146]},
+    {id:'art', title:'Creativity has no age.', copy:'Inspired by Aai, art is a way to rediscover possibility and preserve a legacy for generations.', link:'Explore the art archive', href:'#sc-archive', coordinate:'THE LIGHT OF CREATIVITY', offset:-.035, color:[255,198,139]},
+    {id:'education', title:'Encouragement opens doors.', copy:'Learning, creative expression and guidance can help young people imagine new possibilities.', link:'Explore our initiatives', href:'#work', coordinate:'THE LIGHT OF LEARNING', offset:.04, color:[221,235,179]},
+    {id:'care', title:'Care begins with connection.', copy:'The foundation’s commitment to well-being, dignity and community reminds us that meaningful change starts close to home.', link:'Explore our work', href:'#work', coordinate:'THE LIGHT OF COMPASSION', offset:-.02, color:[255,212,177]}
+  ];
+  let earthStoryIndex=0, earthStoryStart=0, earthTourTimer=0, earthTourPlaying=false;
+  const earthStill=()=>reduced||document.documentElement.classList.contains('motion-paused');
+  const earthTourButton=$('#earth-tour'), earthStoryPanel=$('#earth-story');
+  function earthStopTour(){clearTimeout(earthTourTimer);earthTourPlaying=false;earthTourButton.setAttribute('aria-pressed','false');earthTourButton.querySelector('span').textContent='Play stories';earthTourButton.querySelector('path').setAttribute('d','M8 5v14l11-7Z')}
+  function selectEarthStory(index,manual=true){
+    if(manual)earthStopTour();
+    earthStoryIndex=index;earthStoryStart=performance.now();const story=earthStories[index];
+    earthMission.dataset.earthMode=story.id;
+    $$('.mission-story-choice',earthMission).forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)));
+    $('#earth-story-title').textContent=story.title;$('#earth-story-copy').textContent=story.copy;const a=$('#earth-story-link');a.href=story.href;a.replaceChildren(document.createTextNode(story.link+' '));const arrow=document.createElement('span');arrow.setAttribute('aria-hidden','true');arrow.textContent='↗';a.append(arrow);
+    $('#earth-story-coordinate').textContent=story.coordinate;
+    earthStoryPanel.classList.remove('story-arrive');if(!earthStill()){void earthStoryPanel.offsetWidth;earthStoryPanel.classList.add('story-arrive')}
+    globeTouched=true;globeTarget=rootAngle+story.offset+Math.round(globeAngle-rootAngle-story.offset);
+    if(earthStill())drawEarth(0);else drawEarth(performance.now());
+  }
+  function earthTourNext(){if(!earthTourPlaying)return;if(document.hidden||!earthActive){earthStopTour();return}if(earthStoryIndex===earthStories.length-1){earthStopTour();return}selectEarthStory(earthStoryIndex+1,false);earthTourTimer=setTimeout(earthTourNext,5500)}
+  earthTourButton.addEventListener('click',()=>{if(earthTourPlaying){earthStopTour();return}earthTourPlaying=true;earthTourButton.setAttribute('aria-pressed','true');earthTourButton.querySelector('span').textContent='Stop stories';earthTourButton.querySelector('path').setAttribute('d','M9 5v14M15 5v14');selectEarthStory(0,false);earthTourTimer=setTimeout(earthTourNext,5500)});
+  $$('.mission-story-choice',earthMission).forEach((button,i)=>button.addEventListener('click',()=>selectEarthStory(i)));
+  earthHotspot.addEventListener('pointerdown',e=>e.stopPropagation());earthHotspot.addEventListener('click',()=>selectEarthStory(0));$('.earth-root-label',earthMission).addEventListener('click',()=>selectEarthStory(0));
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)earthStopTour()});
+  earthMission.dataset.earthMode='roots';
+  // Project geographic coordinates onto the visible hemisphere using the same
+  // longitude convention as the existing texture. Split paths at the limb.
+  function earthProject(lat,lon,angle,r){const p=lat*Math.PI/180,l=((lon+180)/360-angle)*Math.PI*2;return [r+r*Math.cos(p)*Math.sin(l),r-r*Math.sin(p),Math.cos(p)*Math.cos(l)]}
+  function earthDestination(distance,bearing){const p=rootLat*Math.PI/180,l=rootLon*Math.PI/180,d=distance*Math.PI/180,b=bearing;const p2=Math.asin(Math.sin(p)*Math.cos(d)+Math.cos(p)*Math.sin(d)*Math.cos(b));const l2=l+Math.atan2(Math.sin(b)*Math.sin(d)*Math.cos(p),Math.cos(d)-Math.sin(p)*Math.sin(p2));return [p2*180/Math.PI,l2*180/Math.PI]}
+  function drawEarthStory(t,angle,r,still){
+    if(!earthStoryIndex)return;
+    const story=earthStories[earthStoryIndex],elapsed=still?1.8:Math.max(0,(t-earthStoryStart)/1000),intro=still?1:Math.min(1,elapsed/1.15),phase=still?.45:elapsed*.35,size=ec.width/420;
+    ex.save();ex.beginPath();ex.arc(r,r,r,0,Math.PI*2);ex.clip();ex.lineCap='round';ex.lineJoin='round';
+    const rgb=story.color.join(',');
+    // Art opens a petal-shaped geodesic rosette; learning has concentric
+    // paths and orbiting light; care sends soft expanding wavefronts.
+    const bands=earthStoryIndex===1?4:earthStoryIndex===2?3:4;
+    for(let k=0;k<bands;k++){
+      const drift=earthStoryIndex===3?((phase+k/bands)%1):0;
+      const base=earthStoryIndex===1?8+k*5:earthStoryIndex===2?10+k*12:7+drift*38;
+      let pen=false;
+      ex.beginPath();
+      for(let n=0;n<=100;n++){
+        const b=n/100*Math.PI*2,dist=(base+(earthStoryIndex===1?Math.cos(b*3+phase*.8)*base*.24:earthStoryIndex===2?Math.sin(b*2+phase)*1.6:0))*Math.max(.12,intro);
+        const p=earthDestination(dist,b),v=earthProject(p[0],p[1],angle,r);
+        if(v[2]<=.018){pen=false;continue}
+        if(!pen){ex.moveTo(v[0],v[1]);pen=true}else ex.lineTo(v[0],v[1]);
+      }
+      const opacity=(earthStoryIndex===3?.68*(1-drift):.62-k*.09)*intro;
+      ex.strokeStyle='rgba('+rgb+','+opacity+')';ex.lineWidth=(k===0?1.9:1.2)*size;ex.shadowColor='rgba('+rgb+',.8)';ex.shadowBlur=7*size;ex.stroke();
+      if(earthStoryIndex!==3){const b=phase*(k%2?-.75:.85)+k*1.7,p=earthDestination(base*Math.max(.12,intro),b),v=earthProject(p[0],p[1],angle,r);if(v[2]>.04){ex.fillStyle='rgba('+rgb+','+(.9*intro)+')';ex.beginPath();ex.arc(v[0],v[1],2.3*size,0,Math.PI*2);ex.fill()}}
+    }
+    ex.restore();
+  }
   function initEarth() { const n = matchMedia('(max-width:800px)').matches ? 300 : 420; ec.width = ec.height = n; earthImage = ex.createImageData(n, n); lookup = []; const rad = n / 2 - 1; for (let y = 0; y < n; y++)for (let x = 0; x < n; x++) { const px = (x - rad) / rad, py = (y - rad) / rad, r = px * px + py * py; if (r > 1) continue; const z = Math.sqrt(1 - r), lat = Math.asin(-py), lon = Math.atan2(px, z); const shade = .48 + .65 * Math.max(0, (-px * .38 - py * .40 + z * .83)); lookup.push([4 * (y * n + x), lon / (Math.PI * 2), .5 - lat / Math.PI, shade, z]) } }
   function drawEarth(t) {
     if (!texture || !lookup) return; const out = earthImage.data, src = texture.data, tw = texture.w, th = texture.h, still = reduced || document.documentElement.classList.contains('motion-paused'); const target = globeTarget + (!globeTouched && !still ? .045 * Math.sin(t * .00043) : 0); globeAngle = still || globeDrag ? target : globeAngle + (target - globeAngle) * .12; const angle = globeAngle; for (const q of lookup) { const [i, lon, lat, shade, z] = q; const xx = Math.floor((((lon + angle) % 1 + 1) % 1) * tw), yy = Math.min(th - 1, Math.max(0, Math.floor(lat * th))), off = (yy * tw + xx) * 4; const limb = Math.pow(1 - z, 3); const land = Math.max(0, src[off + 1] - src[off + 2] + 8) / 12; out[i] = Math.min(255, src[off] * shade * 1.13 + land * 12 + 45 * limb); out[i + 1] = Math.min(255, src[off + 1] * shade * 1.24 + land * 9 + 125 * limb); out[i + 2] = Math.min(255, src[off + 2] * shade * 1.38 + 200 * limb); out[i + 3] = 255 } ex.putImageData(earthImage, 0, 0);
     const rel = (rootAngle - angle) * Math.PI * 2, phi = rootLat * Math.PI / 180, r = ec.width / 2 - 1;
-    if (Math.cos(rel) > 0.12) {
+    drawEarthStory(t,angle,r,still);
+    const front=Math.cos(rel)>0.12;
+    earthHotspot.hidden=!front;
+    if (front) {
       const x = r + r * Math.cos(phi) * Math.sin(rel), y = r - r * Math.sin(phi), size = ec.width / 420;
+      earthHotspot.style.left=(x/ec.width*100)+'%';earthHotspot.style.top=(y/ec.height*100)+'%';
       ex.save(); ex.lineWidth = 1.2 * size; const pulse = still ? .45 : (t % 2400) / 2400;
       ex.strokeStyle = `rgba(255,210,139,${.65 * (1 - pulse)})`; ex.beginPath(); ex.arc(x, y, (8 + 25 * pulse) * size, 0, Math.PI * 2); ex.stroke();
       const glow = ex.createRadialGradient(x, y, 0, x, y, 20 * size); glow.addColorStop(0, '#ffda8baa'); glow.addColorStop(1, '#ffca7300'); ex.fillStyle = glow; ex.fillRect(x - 20 * size, y - 20 * size, 40 * size, 40 * size);
@@ -68,12 +131,12 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-dial
     }
   }
   const globeHolder = ec.parentElement, home = $('#earth-home');
-  globeHolder.addEventListener('pointerdown', e => { globeTouched = true; globeTarget = globeAngle; globeDrag = { id: e.pointerId, x: e.clientX, y: e.clientY, angle: globeAngle }; if (e.pointerType === 'mouse') globeHolder.setPointerCapture(e.pointerId) });
+  globeHolder.addEventListener('pointerdown', e => { earthStopTour(); globeTouched = true; globeTarget = globeAngle; globeDrag = { id: e.pointerId, x: e.clientX, y: e.clientY, angle: globeAngle }; if (e.pointerType === 'mouse') globeHolder.setPointerCapture(e.pointerId) });
   globeHolder.addEventListener('pointermove', e => { if (!globeDrag || e.pointerId !== globeDrag.id) return; const dx = e.clientX - globeDrag.x, dy = e.clientY - globeDrag.y; if (e.pointerType === 'touch' && Math.abs(dy) > Math.abs(dx) && Math.abs(dx) < 18) return; globeTarget = globeDrag.angle - dx / globeHolder.clientWidth * .73; drawEarth(performance.now()) });
   const endGlobe = e => { if (globeDrag?.id === e.pointerId) globeDrag = null }; globeHolder.addEventListener('pointerup', endGlobe); globeHolder.addEventListener('pointercancel', endGlobe); globeHolder.addEventListener('lostpointercapture', endGlobe); window.addEventListener('pointerup', endGlobe);
-  globeHolder.addEventListener('keydown', e => { if (!['ArrowLeft', 'ArrowRight', 'Home'].includes(e.key)) return; e.preventDefault(); globeTouched = true; globeTarget = e.key === 'Home' ? rootAngle + Math.round(globeAngle - rootAngle) : globeTarget + (e.key === 'ArrowRight' ? .065 : -.065); if (reduced || document.documentElement.classList.contains('motion-paused')) drawEarth(0) });
-  home.addEventListener('click', () => { globeTouched = true; globeTarget = rootAngle + Math.round(globeAngle - rootAngle); if (reduced || document.documentElement.classList.contains('motion-paused')) drawEarth(0); });
-  new IntersectionObserver(es => earthActive = es[0].isIntersecting, { rootMargin: '80px' }).observe(ec);
+  globeHolder.addEventListener('keydown', e => { if (!['ArrowLeft', 'ArrowRight', 'Home'].includes(e.key)) return; e.preventDefault(); earthStopTour(); if(e.key==='Home'){selectEarthStory(0);return;} globeTouched = true; globeTarget = e.key === 'Home' ? rootAngle + Math.round(globeAngle - rootAngle) : globeTarget + (e.key === 'ArrowRight' ? .065 : -.065); if (reduced || document.documentElement.classList.contains('motion-paused')) drawEarth(0) });
+  home.addEventListener('click', () => selectEarthStory(0));
+  new IntersectionObserver(es => {earthActive=es[0].isIntersecting;if(!earthActive&&earthTourPlaying)earthStopTour()}, { rootMargin: '80px' }).observe(ec);
   let prevEarth = 0, prevRibbon = 0, prevWater = 0;
   // The final lotus reflects onto procedurally animated water, with expanding elliptical ripples.
   const reflection = $('#reflection'), rc = reflection.getContext('2d'); const lotusPhoto = $('#lotus-photo'), lotusScene = $('#lotus-scene'); let waterActive = true, ww = 0, wh = 0, waterDpr = 1; const touches = [];

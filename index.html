@@ -12,7 +12,7 @@
     <link rel="canonical" href="https://ryomensukuna25.github.io/06-Art-Transforms-Lives/" />
     <title>Otari Aai Charitable Foundation | Where Education Meets Artistry</title>
     <link href="style.css?v=approval-r5" rel="stylesheet" />
-    <script defer="" src="script.js?v=approval-r5"></script>
+    <script defer="" src="script.js?v=mission-globe-1"></script>
     <style id="opening-film-css">
         /* Opening intro — cinematic brushed reveal adapted to Otari Aai Charitable Foundation palette. */
         :root {
@@ -605,7 +605,7 @@
     </style>
     <link rel="stylesheet" href="sacred-inserts.css?v=approval-r5">
     <script defer src="sacred-inserts.js?v=approval-r5"></script>
-<link rel="stylesheet" href="shared-shell.css?v=approval-r5"><link rel="stylesheet" href="continuity.css?v=approval-r5"><link rel="stylesheet" href="flow.css?v=approval-r5"><script defer src="flow.js?v=approval-r5"></script></head>
+<link rel="stylesheet" href="shared-shell.css?v=approval-r5"><link rel="stylesheet" href="continuity.css?v=approval-r5"><link rel="stylesheet" href="flow.css?v=approval-r5"><script defer src="flow.js?v=approval-r5"></script><link rel="stylesheet" href="mission-globe.css?v=1"></head>
 
 <body>
     <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
@@ -1017,6 +1017,8 @@
                     <h2 id="mission-title">Be part of<br /><em>our mission.</em></h2>
                     <p>Rooted in Chiplun, inspired by Aai. Help carry forward a legacy of creativity, human dignity and
                         service to community.</p>
+                    <div class="mission-story-picker" role="group" aria-label="Explore the foundation's mission"><button class="mission-story-choice" type="button" data-earth-story="roots" aria-pressed="true" aria-controls="earth-story"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13c4-5 12-5 16 0M12 3v18M5 8l7-5 7 5"/></svg><span>Our roots</span></button><button class="mission-story-choice" type="button" data-earth-story="art" aria-pressed="false" aria-controls="earth-story"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 4 5 5 9 9-4 1-8 6-9 9-1-3-5-8-9-9 4-4 8-5 9-9Z"/></svg><span>Art &amp; legacy</span></button><button class="mission-story-choice" type="button" data-earth-story="education" aria-pressed="false" aria-controls="earth-story"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4-9-4ZM6 10v7l6 3 6-3v-7"/></svg><span>Education</span></button><button class="mission-story-choice" type="button" data-earth-story="care" aria-pressed="false" aria-controls="earth-story"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20 4 12C0 6 8 2 12 8c4-6 12-2 8 4Z"/></svg><span>Community care</span></button></div>
+                    <div class="mission-story" id="earth-story" aria-live="polite" aria-atomic="true"><div class="mission-story-rule" aria-hidden="true"></div><h3 id="earth-story-title">A place to begin.</h3><p id="earth-story-copy">Chiplun, in the Konkan region, is the place we return to: a story of creativity, encouragement and service.</p><a id="earth-story-link" href="contact/">Discover our roots <span aria-hidden="true">↗</span></a></div>
                     <div class="mission-actions"><button class="gold" data-dialog="support">Contribute Today <svg>
                                 <use href="#arrow"></use>
                             </svg></button><a class="mission-link" href="#work">Explore our work <span
@@ -1029,15 +1031,15 @@
                         <div aria-hidden="true" class="earth-orbit earth-orbit-c"></div>
                         <div aria-label="Interactive globe. Use left and right arrow keys to rotate, or Home to return to Chiplun."
                             class="globe" role="group" tabindex="0"><canvas aria-hidden="true" height="420" id="earth"
-                                width="420"></canvas></div>
-                        <div class="earth-label"><span
+                                width="420"></canvas><button class="earth-root-hotspot" type="button" aria-label="Explore our roots in Chiplun" hidden><span aria-hidden="true"></span></button></div>
+                        <button class="earth-label earth-root-label" type="button" aria-label="Return to the Chiplun story"><span
                                 class="earth-label-dot"></span><span><strong>Chiplun</strong><small>Ratnagiri ·
-                                    Maharashtra</small></span></div>
-                        <div aria-hidden="true" class="earth-coordinate">A PLACE TO BEGIN <span>✦</span></div>
+                                    Maharashtra</small></span></button>
+                        <div aria-hidden="true" class="earth-coordinate"><span id="earth-story-coordinate">A PLACE TO BEGIN</span> <span>✦</span></div>
                     </div>
-                    <div class="earth-controls"><span id="earth-help">Drag or use ← → keys</span><button
+                    <div class="earth-controls"><span id="earth-help">Drag to explore · ← → keys</span><button id="earth-tour" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7Z"/></svg><span>Play stories</span></button><button
                             aria-label="Return the globe to Chiplun" id="earth-home" type="button">◎   Return to our
-                            roots</button></div>
+                            roots</button></div><p class="earth-story-note">Light patterns are symbolic, not a map of programme locations.</p>
                 </div>
             </div>
         </section>
