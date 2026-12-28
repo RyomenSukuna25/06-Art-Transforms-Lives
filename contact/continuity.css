@@ -47,3 +47,13 @@ main #location .coast img{position:absolute;inset:0 auto auto 0;width:100%;heigh
 main #location .coast-shade{background:linear-gradient(90deg,#091d2be0 0%,#091d2b9c 36%,#091d2b50 62%,#091d2b08 100%),linear-gradient(0deg,#091d2b 0%,#091d2b38 14%,transparent 37%,transparent 85%,#091d2b65 100%)}
 main #location .visit{background:radial-gradient(ellipse at 38% 50%,#091d2bb0 0%,#091d2b70 48%,transparent 78%);text-shadow:0 1px 5px #091d2b}
 @media(max-width:760px){main #location .coast img{height:128%;object-position:86% top}main #location .coast-shade{background:linear-gradient(90deg,#091d2ba8,#091d2b36),linear-gradient(0deg,#091d2b 0%,#091d2b55 15%,#091d2b25 55%,#091d2b66 100%)}main #location .visit{background:radial-gradient(ellipse at 35% 45%,#091d2bc0 0%,#091d2b90 50%,transparent 80%);padding:14px 12px 6px;border-radius:0}}
+
+
+/* R7 — hero-only composition: preserve the original landscape, extend it
+   behind the copy and down to the existing animated fabric transition. */
+main .hero{min-height:clamp(390px,30vw,455px);padding:28px 0 24px}
+main .hero-art img{width:auto;height:155%;min-width:100%;max-width:none;right:0;top:0;object-fit:contain;object-position:right top;transform-origin:85% 25%;animation:contact-hero-breathe 26s ease-in-out infinite alternate}
+main .hero-shade{background:linear-gradient(90deg,#091d2bf5 0%,#091d2be0 24%,#091d2b80 43%,#091d2b15 68%,transparent 100%),linear-gradient(0deg,#091d2b 0%,#091d2b25 13%,transparent 36%)}
+@keyframes contact-hero-breathe{from{transform:scale(1)}to{transform:scale(1.025)}}
+@media(max-width:760px){main .hero{min-height:390px;padding:25px 0 26px}main .hero-art img{height:151%;min-width:0;right:-35%;animation:none!important}main .hero-shade{background:linear-gradient(0deg,#091d2b 0%,#091d2b9c 25%,#091d2b44 75%,transparent),linear-gradient(90deg,#091d2b85,transparent 90%)}}
+@media(prefers-reduced-motion:reduce){main .hero-art img{animation:none!important}}
