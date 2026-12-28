@@ -88,7 +88,7 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-dial
   // Keep the globe and its story choices adjacent on touch-size layouts.
   // Move the actual controls rather than duplicate them or reorder tab focus.
   const missionCompact=matchMedia('(max-width:760px)'),storyPicker=$('.mission-story-picker',earthMission),missionNarrative=$('.mission-narrative',earthMission),missionVisual=$('.mission-visual',earthMission);
-  function placeEarthStories(){if(missionCompact.matches){const note=$('.earth-story-note',missionVisual);missionVisual.insertBefore(storyPicker,note);missionVisual.insertBefore(earthStoryPanel,note)}else{const actions=$('.mission-actions',missionNarrative);missionNarrative.insertBefore(storyPicker,actions);missionNarrative.insertBefore(earthStoryPanel,actions)}}
+  function placeEarthStories(){$('#earth-help').textContent=missionCompact.matches?'Swipe to explore':'Drag to explore · ← → keys';if(missionCompact.matches){const note=$('.earth-story-note',missionVisual);missionVisual.insertBefore(storyPicker,note);missionVisual.insertBefore(earthStoryPanel,note)}else{const actions=$('.mission-actions',missionNarrative);missionNarrative.insertBefore(storyPicker,actions);missionNarrative.insertBefore(earthStoryPanel,actions)}}
   missionCompact.addEventListener('change',placeEarthStories);placeEarthStories();
   // Project geographic coordinates onto the visible hemisphere using the same
   // longitude convention as the existing texture. Split paths at the limb.
@@ -108,7 +108,7 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-dial
       let pen=false;
       ex.beginPath();
       for(let n=0;n<=100;n++){
-        const b=n/100*Math.PI*2,dist=(base+(earthStoryIndex===1?Math.cos(b*3+phase*.8)*base*.24:earthStoryIndex===2?Math.sin(b*2+phase)*1.6:0))*Math.max(.12,intro);
+        const b=n/100*Math.PI*2,dist=(base+(earthStoryIndex===1?Math.cos(b*5+phase*.8)*base*.23:earthStoryIndex===2?Math.sin(b*2+phase)*1.6:0))*Math.max(.12,intro);
         const p=earthDestination(dist,b),v=earthProject(p[0],p[1],angle,r);
         if(v[2]<=.018){pen=false;continue}
         if(!pen){ex.moveTo(v[0],v[1]);pen=true}else ex.lineTo(v[0],v[1]);
