@@ -38,3 +38,12 @@ html.paused main .hero-art img,html.motion-paused main .hero-art img{animation:n
 /* Reduce the dark gap seen in the 1440 and 390px actual screenshots. */
 @media(min-width:761px){main .hero{min-height:clamp(425px,32vw,500px);padding:32px 0 27px}main .hero-copy>p:not(.eyebrow){margin:17px 0 8px}main .hero-shade{background:linear-gradient(90deg,#091d2bf0 0%,#091d2ba0 26%,#091d2b18 53%,transparent 73%),linear-gradient(0deg,#091d2b,transparent 22%)}}
 @media(max-width:760px){main .hero{min-height:365px;padding:25px 0 17px}main .hero-copy>p:not(.eyebrow){margin:16px 0 8px}}
+
+/* R6: full-height coastal scenery, including behind the location controls.
+   Overscan the original artwork so its baked-in bottom ribbon stays outside
+   the section; the shared animated fabric remains the only transition. */
+main #location .coast{inset:0!important;overflow:hidden;background:none!important}
+main #location .coast img{position:absolute;inset:0 auto auto 0;width:100%;height:128%;min-width:0;max-width:none;object-fit:cover;object-position:right top;mask-image:none!important;filter:saturate(1.06);animation:none!important}
+main #location .coast-shade{background:linear-gradient(90deg,#091d2be0 0%,#091d2b9c 36%,#091d2b50 62%,#091d2b08 100%),linear-gradient(0deg,#091d2b 0%,#091d2b38 14%,transparent 37%,transparent 85%,#091d2b65 100%)}
+main #location .visit{background:linear-gradient(90deg,#091d2bb8,#091d2b45);text-shadow:0 1px 5px #091d2b}
+@media(max-width:760px){main #location .coast img{height:128%;object-position:86% top}main #location .coast-shade{background:linear-gradient(90deg,#091d2ba8,#091d2b36),linear-gradient(0deg,#091d2b 0%,#091d2b55 15%,#091d2b25 55%,#091d2b66 100%)}main #location .visit{background:linear-gradient(90deg,#091d2bb5,#091d2b70);padding:14px 12px 6px;border-radius:0 0 8px 8px}}
