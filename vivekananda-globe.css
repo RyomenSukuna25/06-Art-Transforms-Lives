@@ -1,0 +1,54 @@
+/* Scoped to the existing mission globe and its expanded archive. */
+#mission .earth-controls{gap:8px;flex-wrap:wrap}
+#mission .earth-controls #earth-help{flex:1;min-width:105px}
+#mission .journey-expand,#journey-dialog button{font:500 12px/1.4 var(--sans,Arial,sans-serif);cursor:pointer;color:#f5d6a3;background:#0b2434;border:1px solid #e5ba795c;border-radius:100px;padding:10px 15px;min-height:44px}
+#mission .journey-expand{background:linear-gradient(115deg,#ffda9f,#e9a64e);color:#251a10;border-color:#f4c17d}
+#mission .earth-label{pointer-events:none}
+.journey-pins{position:absolute;inset:0;z-index:4;pointer-events:none;overflow:visible}
+.journey-pin{position:absolute;transform:translate(-50%,-50%);width:30px;height:30px;border:0;background:transparent;padding:0;display:grid;place-items:center;cursor:pointer;pointer-events:auto;touch-action:manipulation;outline-offset:2px}
+.journey-pin[hidden]{display:none!important}
+.journey-pin::before{content:'';width:7px;height:7px;background:#ffe2a3;border:1px solid #fff0ce;border-radius:50%;box-shadow:0 0 8px 3px #e9b76885;transition:transform .2s}
+.journey-pin[data-kind=foundation]::before{background:#c3e7fa;box-shadow:0 0 8px 3px #8fc3ec80}
+.journey-pin[aria-pressed=true]::before{transform:scale(1.4);box-shadow:0 0 0 5px #ffcc743d,0 0 18px 5px #ffce82aa}
+.journey-pin:hover::before,.journey-pin:focus-visible::before{transform:scale(1.6)}
+#journey-dialog{position:fixed;inset:0;margin:auto;width:min(1220px,calc(100% - 40px));max-width:none;max-height:calc(100dvh - 40px);padding:0;border:1px solid #e1bd835e;border-radius:24px 60px 24px 24px;background:radial-gradient(ellipse at 33% 40%,#17384c 0%,#0b2434 36%,#091d2b 72%);color:#f9ebd5;overflow:auto;box-shadow:0 24px 120px #000b;z-index:500;font-family:var(--sans,Arial,sans-serif)}
+#journey-dialog::backdrop{background:#020e19d9;backdrop-filter:blur(9px)}
+#journey-dialog[open]{animation:journey-unfold .65s cubic-bezier(.19,1,.22,1) both}
+@keyframes journey-unfold{from{opacity:0;transform:scale(.72) translateY(30px)}to{opacity:1;transform:none}}
+.journey-shell{padding:clamp(20px,3vw,40px)}
+.journey-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;border-bottom:1px solid #e6bf8030;padding-bottom:18px}
+.journey-kicker,.journey-chapter{font-size:10px;letter-spacing:.18em;color:#f4c17d;margin:0 0 9px}
+#journey-dialog h2{font:400 clamp(32px,4vw,55px)/1.06 var(--serif,Georgia,serif);letter-spacing:-.04em;margin:0;color:#fcf1db}
+#journey-dialog h2 em{color:#f4c17d}
+#journey-dialog .journey-close{font-size:28px;line-height:1;width:44px;height:44px;min-width:44px;padding:0}
+.journey-body{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr);align-items:center;gap:clamp(20px,4vw,48px);padding-top:18px}
+.journey-world{position:relative;min-width:0;display:flex;flex-direction:column;align-items:center}
+#journey-stage-mount{width:100%;display:grid;place-items:center;overflow:hidden;min-height:0}
+#journey-dialog .earth-stage{width:min(100%,630px);aspect-ratio:1.1;isolation:isolate;transition:transform .5s;transform:scale(var(--journey-zoom,1))}
+#journey-dialog .earth-stage .globe{width:78%;touch-action:none;overflow:visible}
+#journey-dialog .earth-stage canvas{border-radius:50%}
+#journey-dialog .earth-coordinate{top:3%;left:3%;color:#d9bb8a}
+#journey-dialog .earth-label{display:none}
+#journey-dialog .journey-pin{width:40px;height:40px}
+#journey-dialog .journey-pin::before{width:9px;height:9px}
+#journey-dialog .journey-toolbar{display:flex;justify-content:center;flex-wrap:wrap;gap:8px}
+#journey-dialog .journey-toolbar button[aria-pressed=true]{background:#d4a45a30;border-color:#f4c17d}
+.journey-instruction{font-size:11px;color:#b4c9d5;line-height:1.5;text-align:center;margin:12px 0 0}
+.journey-zoom{position:absolute;right:0;top:20px;display:grid;gap:5px;z-index:10}
+#journey-dialog .journey-zoom button{width:42px;height:42px;padding:0;font-size:21px}
+.journey-detail{min-width:0;border-left:1px solid #e0b77840;padding:20px 0 20px clamp(16px,2.8vw,35px)}
+.journey-location{font:400 clamp(28px,3.5vw,45px)/1.1 var(--serif,Georgia,serif);color:#ffe3b0}
+.journey-date{font-size:12px;color:#e4bd86;margin:10px 0 21px}
+#journey-dialog h3{font:400 25px/1.2 var(--serif,Georgia,serif);margin:0 0 10px;color:#fff1d7}
+#journey-description{font-size:15px;line-height:1.7;color:#d4e1e6;margin:0 0 15px}
+#journey-source{font-size:12px;color:#f4c17d;text-decoration:underline;text-underline-offset:4px}
+.journey-nav{display:flex;gap:8px;margin:20px 0}
+#journey-dialog .journey-nav button{font-size:18px;min-width:44px;padding:6px 12px}
+.journey-detail label{display:block;font-size:12px;color:#e8d1aa;margin:12px 0 6px}
+#journey-location-picker{width:100%;min-height:46px;padding:9px 12px;color:#f9ecd4;background:#102d40;border:1px solid #e2ba7966;border-radius:8px;font:14px/1.4 var(--sans,Arial,sans-serif)}
+.journey-footnote{font-size:11px;line-height:1.5;color:#a8c0cc;margin:17px 0 0}
+#journey-dialog :focus-visible,#mission .journey-expand:focus-visible,.journey-pin:focus-visible{outline:2px solid #ffe0a5;outline-offset:3px}
+@media(max-width:760px){#mission .earth-controls{justify-content:center}#mission #earth-help{flex-basis:100%;text-align:center}.journey-body{grid-template-columns:1fr;gap:18px}#journey-dialog{width:calc(100% - 16px);max-height:calc(100dvh - 16px);border-radius:18px 32px 18px 18px}.journey-shell{padding:16px}.journey-head{padding-bottom:12px}#journey-dialog .earth-stage{aspect-ratio:1.13;max-width:420px}#journey-dialog .earth-stage .globe{width:77%}.journey-detail{border-left:0;border-top:1px solid #e0b77840;padding:18px 0 0}.journey-instruction{font-size:10px}.journey-zoom{top:8px}.journey-pin{width:27px;height:27px}#journey-dialog .journey-pin{width:32px;height:32px}#journey-dialog .journey-toolbar button{font-size:11px;padding-inline:10px}}
+@media(prefers-reduced-motion:reduce){#journey-dialog[open]{animation:none!important}#journey-dialog *{transition:none!important}}
+html.motion-paused #journey-dialog[open]{animation:none!important}
+html:not(.js) #mission .journey-expand{display:none}
