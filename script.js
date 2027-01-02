@@ -63,7 +63,7 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-dial
   let globeAngle=rootAngle, globeTarget=rootAngle, pitch=0,pitchTarget=0,lastPitch=99, globeDrag=null, spinning=true, selected=0, zoom=1, guideTimer=0, guidePlaying=false, lastTime=0, returnFocus=null;
   const radians=Math.PI/180, tau=Math.PI*2, cap=(n,a,b)=>Math.max(a,Math.min(b,n));
   const quiet=()=>reduced||document.documentElement.classList.contains('motion-paused');
-  const pinButtons=places.map((p,i)=>{const b=document.createElement('button');b.type='button';b.className='journey-pin';b.dataset.kind=p.kind||'history';b.dataset.place=p.id;b.title=p.name;b.setAttribute('aria-label','Explore '+p.name);b.setAttribute('aria-pressed',String(i===0));b.hidden=true;b.addEventListener('pointerdown',e=>e.stopPropagation());b.addEventListener('click',e=>{e.stopPropagation();openJourney(i)});pins.append(b);const option=document.createElement('option');option.value=String(i);option.textContent=p.name+' · '+p.year;picker.append(option);return b});
+  const pinButtons=places.map((p,i)=>{const b=document.createElement('button');b.type='button';b.className='journey-pin';b.dataset.kind=p.kind||'history';b.dataset.place=p.id;b.dataset.name=p.name;b.title=p.name;b.setAttribute('aria-label','Explore '+p.name);b.setAttribute('aria-pressed',String(i===0));b.hidden=true;b.addEventListener('pointerdown',e=>e.stopPropagation());b.addEventListener('click',e=>{e.stopPropagation();openJourney(i)});pins.append(b);const option=document.createElement('option');option.value=String(i);option.textContent=p.name+' · '+p.year;picker.append(option);return b});
   function initEarth(){
     const n=modal.open?(innerWidth<760?360:540):(innerWidth<800?300:420);
     ec.width=ec.height=n;earthImage=ex.createImageData(n,n);lookup=[];lastPitch=99;
@@ -110,13 +110,13 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-dial
     drawEarth(performance.now());
   }
   function openJourney(i=selected){
-    if(!modal.open){returnFocus=document.activeElement;stage.before(origin);mount.append(stage);modal.showModal();zoom=1;stage.style.setProperty('--journey-zoom','1');initEarth();document.documentElement.classList.add('journey-open');}
-    selectPlace(i);$('#journey-dialog .journey-close').focus({preventScroll:true});
+    const opening=!modal.open;if(opening){returnFocus=document.activeElement;stage.before(origin);mount.append(stage);modal.showModal();zoom=1;stage.style.setProperty('--journey-zoom','1');initEarth();document.documentElement.classList.add('journey-open');}
+    selectPlace(i);if(opening)$('#journey-dialog .journey-close').focus({preventScroll:true});
   }
   $('#journey-open').addEventListener('click',()=>openJourney(selected));
   $('#journey-dialog .journey-close').addEventListener('click',()=>modal.close());
   modal.addEventListener('click',e=>{if(e.target===modal)modal.close()});
-  modal.addEventListener('close',()=>{stopGuide();origin.replaceWith(stage);document.documentElement.classList.remove('journey-open');stage.style.removeProperty('--journey-zoom');selectPlace(0);initEarth();drawEarth(performance.now());if(returnFocus?.isConnected&&!returnFocus.hidden)returnFocus.focus({preventScroll:true});else $('#journey-open').focus({preventScroll:true})});
+  modal.addEventListener('close',()=>{stopGuide();origin.replaceWith(stage);document.documentElement.classList.remove('journey-open');stage.style.removeProperty('--journey-zoom');selectPlace(0);setSpin(!quiet());initEarth();drawEarth(performance.now());if(returnFocus?.isConnected&&!returnFocus.hidden)returnFocus.focus({preventScroll:true});else $('#journey-open').focus({preventScroll:true})});
   picker.addEventListener('change',()=>selectPlace(Number(picker.value)));
   $('#journey-prev').addEventListener('click',()=>selectPlace((selected+places.length-1)%places.length));$('#journey-next').addEventListener('click',()=>selectPlace((selected+1)%places.length));
   $('#journey-reset').addEventListener('click',()=>selectPlace(0));home.addEventListener('click',()=>selectPlace(0));

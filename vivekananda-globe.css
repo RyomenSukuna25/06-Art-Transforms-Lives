@@ -52,3 +52,10 @@
 @media(prefers-reduced-motion:reduce){#journey-dialog[open]{animation:none!important}#journey-dialog *{transition:none!important}}
 html.motion-paused #journey-dialog[open]{animation:none!important}
 html:not(.js) #mission .journey-expand{display:none}
+
+/* The historic markers are lights, not toolbar buttons. */
+#journey-dialog .journey-pin{padding:0;border:0;background:transparent;border-radius:50%;min-height:0;box-shadow:none}
+#journey-dialog .journey-pin::after{content:attr(data-name);position:absolute;left:50%;bottom:100%;transform:translateX(-50%);font-size:11px;line-height:1.2;white-space:nowrap;color:#ffebc7;text-shadow:0 2px 7px #04121c,0 0 5px #04121c;background:#091d2bd9;border:1px solid #e1bd8344;padding:4px 7px;border-radius:5px;opacity:0;pointer-events:none}
+#journey-dialog .journey-pin:hover::after,#journey-dialog .journey-pin:focus-visible::after,#journey-dialog .journey-pin[aria-pressed=true]::after{opacity:1}
+html.journey-open{overflow:hidden}
+@media(max-width:760px){#journey-dialog .journey-pin::after{font-size:10px}}
